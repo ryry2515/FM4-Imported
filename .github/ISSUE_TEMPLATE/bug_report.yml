@@ -1,0 +1,37 @@
+name: Bug report
+description: Something in the builder or in a built package does not work as expected
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting. Please do not attach game files (they are copyrighted); describe them instead.
+  - type: input
+    id: version
+    attributes:
+      label: FM4 Imported version
+      description: "The package version from ModDB, or the commit you built from."
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where does it happen?
+      options:
+        - Building the packages (builder)
+        - In the game on Xenia
+        - In the game on an Xbox 360
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+      description: Include the car (and its FM4 name) if it is about one car.
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Error text or xenia.log lines
+      render: text
