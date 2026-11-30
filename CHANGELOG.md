@@ -34,4 +34,3 @@
 - A few pop-up headlight cars can still look a little off in photo mode or free roam, and an opened pod on some cars looks like a dark plate.
 - The Autoshow brand page can lag on a real 360: quite a bit on a 5400 rpm hard drive, hardly at all on an SSD.
 - The Autoshow PI of cars that were not measured can differ from the garage PI by a few points (typically within 0.02 PI, a few cars up to 0.04).
-- Rally events with FM4 cars were tested in Xenia only. Some aero kits are missing.
