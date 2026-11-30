@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Download the ready-made packages (ModDB)
+    url: https://www.moddb.com/mods/fm4-imported
+    about: The built packages are on ModDB; this repository is the builder.
+  - name: Report a security problem privately
+    url: https://github.com/ryry2515/FM4-Imported/security/advisories/new
+    about: Please do not report security problems in a public issue.

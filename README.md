@@ -1,4 +1,6 @@
-# FM4 Imported
+<p align="center"><img src="docs/banner.svg" alt="FM4 Imported: Forza Motorsport 4 cars in Forza Horizon 1" width="100%"></p>
+
+<p align="center"><a href="https://github.com/ryry2515/FM4-Imported/actions/workflows/tests.yml"><img alt="Tests" src="https://github.com/ryry2515/FM4-Imported/actions/workflows/tests.yml/badge.svg"></a> <a href="https://www.moddb.com/mods/fm4-imported"><img alt="Download on ModDB" src="https://img.shields.io/badge/download-ModDB-c0392b"></a> <img alt="License" src="https://img.shields.io/badge/license-MIT-green"></p>
 
 Forza Motorsport 4 cars in the original **Forza Horizon** (Xbox 360 and Xenia), built from your own game files.
 
