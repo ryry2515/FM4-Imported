@@ -39,19 +39,7 @@ NOTES
 - Do not leave race engine parts installed on a Tesla or Leaf when changing versions: reset them to stock first.
 - Saves from older versions keep their cars. A car that had FM4's old drag tyre keeps working: it now runs a hidden copy of the race tyre,
   which the shop does not list. Choose any tyre in the shop to replace it.
+- Any issue please let me know it helps so much slim down issues and get them fixed
 
-KNOWN ISSUES (a patch is planned)
----------------------------------
-- Some pop-up headlight cars can still look a little off: the lights work when driving, but a closed lid can look different from
-  the hood in photo mode or free roam, and an opened pod on a few cars shows as a dark plate. Tell us the car and send a screenshot.
-- The Autoshow brand page can still be slower than FH1's own on real hardware because of the number of cars (the brand pages
-  hold up to ~40 cars); this version uses smaller thumbnails, which made it faster in Xenia. On a console it depends on the
-  drive: on a 5400 rpm hard drive the Autoshow lags quite a bit, on an SSD it is hardly noticeable (two testers). An SSD
-  (or a fast USB drive) in the 360 is the fix.
-- The rally parts of the Rally DLC can be invisible with OpenUDLC, or without the Rally title update.
-- Rally events with FM4 cars work in Xenia (tested with a converted car). If the game crashes after you pick a car,
-  tell us the car and, on Xenia, send xenia.log. A rally-converted car has a different PI from the stock one: that is the game's own maths.
-- PI shown in the Autoshow is exact for 97 cars (measured from the game itself) and a close estimate (typically within 0.02 PI,
-  a few cars up to 0.04) for the rest; the garage shows the game's own number after you buy a car.
 
 Requires Forza Horizon. Fan-made mod, not affiliated with Microsoft, Turn 10 or Playground Games.
