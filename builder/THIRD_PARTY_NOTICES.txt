@@ -1,0 +1,9 @@
+gr2.py is distributed under the Mozilla Public License 2.0.
+
+Its Oodle1 decoder is a Python port of libopengrn/opengr2's oodle1.c:
+https://github.com/arves100/opengr2
+The source credits nwn2mdk's gr2_decompress.cpp as its basis.
+
+The complete modified gr2.py source is included in this builder.
+The MPL-2.0 text is included as LICENSE-MPL-2.0.txt.
+This notice does not change the licensing of unrelated builder files.

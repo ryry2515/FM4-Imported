@@ -1,0 +1,972 @@
+{
+ "20252": {
+  "accel": 8.4976,
+  "braking": 7.8869,
+  "cls": 6,
+  "handling": 8.5497,
+  "launch": 7.3837,
+  "name": "FER_330P4_67",
+  "pi": 0.739756,
+  "speed": 7.9213
+ },
+ "20253": {
+  "accel": 7.3808,
+  "braking": 8.3889,
+  "cls": 5,
+  "handling": 8.5953,
+  "launch": 7.0546,
+  "name": "FER_355Berlinetta_94",
+  "pi": 0.671354,
+  "speed": 7.5306
+ },
+ "20254": {
+  "accel": 7.6849,
+  "braking": 8.7552,
+  "cls": 5,
+  "handling": 8.8418,
+  "launch": 7.7949,
+  "name": "FER_360_99",
+  "pi": 0.707293,
+  "speed": 7.3271
+ },
+ "20255": {
+  "accel": 7.0542,
+  "braking": 8.3167,
+  "cls": 5,
+  "handling": 8.5104,
+  "launch": 6.2354,
+  "name": "FER_512TR_91",
+  "pi": 0.660596,
+  "speed": 7.511
+ },
+ "20258": {
+  "accel": 7.6359,
+  "braking": 8.2763,
+  "cls": 5,
+  "handling": 8.35,
+  "launch": 7.1754,
+  "name": "FER_612_04",
+  "pi": 0.698866,
+  "speed": 8.5105
+ },
+ "20266": {
+  "accel": 4.9469,
+  "braking": 7.0852,
+  "cls": 1,
+  "handling": 7.7947,
+  "launch": 5.4471,
+  "name": "POR_914_70",
+  "pi": 0.444657,
+  "speed": 3.0
+ },
+ "20268": {
+  "accel": 6.378524780273,
+  "braking": 7.750647068024,
+  "cls": 3,
+  "handling": 8.172221183777,
+  "launch": 6.490726947784,
+  "name": "POR_944Turbo_89",
+  "pi": 0.595832049847,
+  "speed": 5.717175006866
+ },
+ "20287": {
+  "accel": 6.688057422638,
+  "braking": 7.648735046387,
+  "cls": 4,
+  "handling": 8.092142105103,
+  "launch": 6.052943706512,
+  "name": "CHE_Camaro35thAnniversary_02",
+  "pi": 0.599292874336,
+  "speed": 6.290497779846
+ },
+ "20290": {
+  "accel": 6.4693,
+  "braking": 6.0524,
+  "cls": 2,
+  "handling": 6.9189,
+  "launch": 5.0154,
+  "name": "CHE_CamaroZ28_69",
+  "pi": 0.532648,
+  "speed": 4.3645
+ },
+ "20292": {
+  "accel": 8.8443,
+  "braking": 9.4786,
+  "cls": 6,
+  "handling": 9.4314,
+  "launch": 7.9734,
+  "name": "POR_CarreraGT_03",
+  "pi": 0.804784,
+  "speed": 8.72
+ },
+ "20307": {
+  "accel": 6.8285,
+  "braking": 7.3509,
+  "cls": 4,
+  "handling": 7.7044,
+  "launch": 7.8626,
+  "name": "BEN_Continental_04",
+  "pi": 0.635187,
+  "speed": 8.3956
+ },
+ "20308": {
+  "accel": 5.4431,
+  "braking": 7.8381,
+  "cls": 2,
+  "handling": 8.0502,
+  "launch": 5.6207,
+  "name": "MIN_CooperS_03",
+  "pi": 0.51821,
+  "speed": 4.0915
+ },
+ "20314": {
+  "accel": 7.5514,
+  "braking": 8.5615,
+  "cls": 5,
+  "handling": 8.858,
+  "launch": 6.3573,
+  "name": "CHE_CorvetteZ06_02",
+  "pi": 0.694587,
+  "speed": 7.7511
+ },
+ "20321": {
+  "accel": 7.2188,
+  "braking": 8.0294,
+  "cls": 4,
+  "handling": 8.0563,
+  "launch": 6.3778,
+  "name": "CAD_CTSV_04",
+  "pi": 0.634772,
+  "speed": 7.0141
+ },
+ "20341": {
+  "accel": 8.1865,
+  "braking": 8.8872,
+  "cls": 6,
+  "handling": 8.9119,
+  "launch": 7.7866,
+  "name": "FER_F430_04",
+  "pi": 0.753125,
+  "speed": 8.627
+ },
+ "20351": {
+  "accel": 7.7172,
+  "braking": 9.0791,
+  "cls": 5,
+  "handling": 9.1042,
+  "launch": 6.977,
+  "name": "LAM_Gallardo_05",
+  "pi": 0.737554,
+  "speed": 8.2971
+ },
+ "20394": {
+  "accel": 8.9152,
+  "braking": 8.8944,
+  "cls": 6,
+  "handling": 8.9651,
+  "launch": 9.4863,
+  "name": "NIS_SkylineMinesR32_93",
+  "pi": 0.781036,
+  "speed": 8.9207
+ },
+ "20400": {
+  "accel": 6.106,
+  "braking": 8.3089,
+  "cls": 3,
+  "handling": 8.4146,
+  "launch": 6.2019,
+  "name": "HON_CivicMugen_04",
+  "pi": 0.577118,
+  "speed": 5.4318
+ },
+ "20401": {
+  "accel": 6.211,
+  "braking": 8.731,
+  "cls": 3,
+  "handling": 8.8451,
+  "launch": 6.3609,
+  "name": "HON_IntegraMugen_02",
+  "pi": 0.590616,
+  "speed": 5.0816
+ },
+ "20407": {
+  "accel": 6.9847,
+  "braking": 8.3362,
+  "cls": 4,
+  "handling": 8.5683,
+  "launch": 7.0839,
+  "name": "ACU_NSX_05",
+  "pi": 0.647765,
+  "speed": 7.0311
+ },
+ "20408": {
+  "accel": 7.037,
+  "braking": 8.3568,
+  "cls": 4,
+  "handling": 8.5743,
+  "launch": 7.1544,
+  "name": "ACU_NSX_97",
+  "pi": 0.645519,
+  "speed": 6.5588
+ },
+ "20420": {
+  "accel": 6.843,
+  "braking": 7.7424,
+  "cls": 4,
+  "handling": 8.0612,
+  "launch": 7.2458,
+  "name": "AUD_RS6_03",
+  "pi": 0.626983,
+  "speed": 7.1237
+ },
+ "20423": {
+  "accel": 5.78,
+  "braking": 7.9656,
+  "cls": 3,
+  "handling": 8.2067,
+  "launch": 6.2647,
+  "name": "MAZ_RX7_90",
+  "pi": 0.563583,
+  "speed": 5.7347
+ },
+ "20425": {
+  "accel": 7.0648,
+  "braking": 8.4362,
+  "cls": 5,
+  "handling": 8.6895,
+  "launch": 6.9851,
+  "name": "MAZ_RX7SpiritR_02",
+  "pi": 0.664759,
+  "speed": 7.1351
+ },
+ "20430": {
+  "accel": 6.2086,
+  "braking": 7.6358,
+  "cls": 3,
+  "handling": 8.0434,
+  "launch": 6.9517,
+  "name": "VOL_S60R_04",
+  "pi": 0.591285,
+  "speed": 6.1402
+ },
+ "20460": {
+  "accel": 5.0675,
+  "braking": 7.8993,
+  "cls": 2,
+  "handling": 8.0988,
+  "launch": 5.4721,
+  "name": "TOY_Supra20GT_92",
+  "pi": 0.517924,
+  "speed": 5.3747
+ },
+ "20473": {
+  "accel": 8.4805,
+  "braking": 9.1844,
+  "cls": 6,
+  "handling": 9.2204,
+  "launch": 7.2397,
+  "name": "NIS_TopSecretSilvia_00",
+  "pi": 0.792087,
+  "speed": 4.918
+ },
+ "20479": {
+  "accel": 7.239607810974,
+  "braking": 8.137076377869,
+  "cls": 5,
+  "handling": 8.275172233582,
+  "launch": 6.271074771881,
+  "name": "AST_Vanquish_01",
+  "pi": 0.664785265923,
+  "speed": 7.871796131134
+ },
+ "20482": {
+  "accel": 8.7187,
+  "braking": 10.0,
+  "cls": 7,
+  "handling": 10.0,
+  "launch": 8.1078,
+  "name": "DOD_ViperCC_03",
+  "pi": 0.837301,
+  "speed": 6.779
+ },
+ "20484": {
+  "accel": 8.0378,
+  "braking": 8.6757,
+  "cls": 5,
+  "handling": 8.9151,
+  "launch": 7.1501,
+  "name": "DOD_ViperSRT10_03",
+  "pi": 0.732133,
+  "speed": 8.7821
+ },
+ "20498": {
+  "accel": 9.8286,
+  "braking": 10.0,
+  "cls": 9,
+  "handling": 10.0,
+  "launch": 8.4934,
+  "name": "BEN_7_Speed8_03",
+  "pi": 1.0,
+  "speed": 9.6141
+ },
+ "20524": {
+  "accel": 9.9901,
+  "braking": 10.0,
+  "cls": 9,
+  "handling": 10.0,
+  "launch": 8.8765,
+  "name": "FER_12_333SP_98",
+  "pi": 1.0,
+  "speed": 8.8546
+ },
+ "20565": {
+  "accel": 7.6621,
+  "braking": 8.5532,
+  "cls": 5,
+  "handling": 8.7234,
+  "launch": 6.8135,
+  "name": "BMW_M3GTR_05",
+  "pi": 0.693327,
+  "speed": 7.0585
+ },
+ "20616": {
+  "accel": 5.9807,
+  "braking": 7.7032,
+  "cls": 3,
+  "handling": 7.9162,
+  "launch": 5.8894,
+  "name": "FOR_FocusST_06",
+  "pi": 0.555005,
+  "speed": 4.9354
+ },
+ "20617": {
+  "accel": 7.1418,
+  "braking": 7.8956,
+  "cls": 4,
+  "handling": 8.0228,
+  "launch": 6.1198,
+  "name": "SHE_GT500_07",
+  "pi": 0.644257,
+  "speed": 6.9587
+ },
+ "20628": {
+  "accel": 7.9807,
+  "braking": 9.4029,
+  "cls": 6,
+  "handling": 9.3411,
+  "launch": 8.4318,
+  "name": "POR_997GT3RS_07",
+  "pi": 0.74721,
+  "speed": 7.3231
+ },
+ "21002": {
+  "accel": 7.63,
+  "braking": 8.7988,
+  "cls": 5,
+  "handling": 8.846,
+  "launch": 8.7553,
+  "name": "AUD_R8_08",
+  "pi": 0.713115,
+  "speed": 8.4608
+ },
+ "21003": {
+  "accel": 8.5432,
+  "braking": 8.9058,
+  "cls": 6,
+  "handling": 8.8318,
+  "launch": 7.5704,
+  "name": "FER_599_06",
+  "pi": 0.776352,
+  "speed": 9.5394
+ },
+ "21008": {
+  "accel": 7.150016784668,
+  "braking": 8.324513435364,
+  "cls": 5,
+  "handling": 8.571333885193,
+  "launch": 8.203254699707,
+  "name": "AUD_TT_07",
+  "pi": 0.661312997341,
+  "speed": 6.809187889099
+ },
+ "21017": {
+  "accel": 8.4362,
+  "braking": 8.8831,
+  "cls": 6,
+  "handling": 8.8811,
+  "launch": 7.8264,
+  "name": "LAM_MurcielagoLP640_07",
+  "pi": 0.763197,
+  "speed": 8.7257
+ },
+ "21035": {
+  "accel": 7.2494,
+  "braking": 7.9691,
+  "cls": 4,
+  "handling": 8.0322,
+  "launch": 6.1651,
+  "name": "DOD_ChallengerSRT8_09",
+  "pi": 0.634143,
+  "speed": 6.9088
+ },
+ "21036": {
+  "accel": 7.6506,
+  "braking": 8.1077,
+  "cls": 5,
+  "handling": 8.1324,
+  "launch": 6.5037,
+  "name": "CAD_CTSV_09",
+  "pi": 0.676203,
+  "speed": 8.0224
+ },
+ "21046": {
+  "accel": 8.3594,
+  "braking": 10.0,
+  "cls": 6,
+  "handling": 10.0,
+  "launch": 7.4382,
+  "name": "DOD_ViperSRT10ACR_08",
+  "pi": 0.779216,
+  "speed": 7.4761
+ },
+ "21052": {
+  "accel": 7.0562,
+  "braking": 7.5921,
+  "cls": 3,
+  "handling": 7.3888,
+  "launch": 6.3912,
+  "name": "DOD_RamSRT10_06",
+  "pi": 0.594153,
+  "speed": 5.4691
+ },
+ "21053": {
+  "accel": 6.3262,
+  "braking": 6.7168,
+  "cls": 3,
+  "handling": 7.1611,
+  "launch": 7.2005,
+  "name": "AUD_Q7_09",
+  "pi": 0.569049,
+  "speed": 6.2985
+ },
+ "21059": {
+  "accel": 7.1583,
+  "braking": 8.2956,
+  "cls": 5,
+  "handling": 8.4885,
+  "launch": 6.8374,
+  "name": "BMW_Z4MCoupe_08",
+  "pi": 0.658861,
+  "speed": 6.7358
+ },
+ "21065": {
+  "accel": 6.6007,
+  "braking": 7.2841,
+  "cls": 3,
+  "handling": 7.8969,
+  "launch": 5.5545,
+  "name": "PON_TransAm_02",
+  "pi": 0.584529,
+  "speed": 6.0996
+ },
+ "21085": {
+  "accel": 5.255841255188,
+  "braking": 7.833631515503,
+  "cls": 2,
+  "handling": 8.289965629578,
+  "launch": 5.44123506546,
+  "name": "REN_Twingo_09",
+  "pi": 0.494910538197,
+  "speed": 3.393690347672
+ },
+ "21095": {
+  "accel": 5.4248,
+  "braking": 7.4604,
+  "cls": 2,
+  "handling": 7.8488,
+  "launch": 6.0725,
+  "name": "SAA_93TurboX_08",
+  "pi": 0.537364,
+  "speed": 5.404
+ },
+ "21117": {
+  "accel": 8.768940925598,
+  "braking": 8.906764030457,
+  "cls": 6,
+  "handling": 8.91367816925,
+  "launch": 9.457310676575,
+  "name": "AUD_R8V10_10",
+  "pi": 0.772240817547,
+  "speed": 9.429026603699
+ },
+ "21118": {
+  "accel": 5.8967,
+  "braking": 8.0312,
+  "cls": 3,
+  "handling": 8.2247,
+  "launch": 5.9972,
+  "name": "VW_GolfGTI_10",
+  "pi": 0.558335,
+  "speed": 5.086
+ },
+ "21119": {
+  "accel": 9.5933,
+  "braking": 9.0503,
+  "cls": 7,
+  "handling": 8.9858,
+  "launch": 9.5887,
+  "name": "BUG_Veyron_09",
+  "pi": 0.84751,
+  "speed": 10.0
+ },
+ "21124": {
+  "accel": 5.3196,
+  "braking": 7.4511,
+  "cls": 2,
+  "handling": 7.9485,
+  "launch": 5.6369,
+  "name": "FIA_131AbarthStradaleFM_80",
+  "pi": 0.464395,
+  "speed": 3.0
+ },
+ "21126": {
+  "accel": 7.3296,
+  "braking": 8.2063,
+  "cls": 5,
+  "handling": 8.2665,
+  "launch": 6.7354,
+  "name": "BMW_M5_09",
+  "pi": 0.671149,
+  "speed": 7.6366
+ },
+ "21174": {
+  "accel": 8.4178,
+  "braking": 8.992,
+  "cls": 6,
+  "handling": 9.0137,
+  "launch": 7.1881,
+  "name": "MER_SLRStirlingMoss_10",
+  "pi": 0.779157,
+  "speed": 9.5909
+ },
+ "21176": {
+  "accel": 7.6429,
+  "braking": 7.9953,
+  "cls": 5,
+  "handling": 8.0772,
+  "launch": 8.5066,
+  "name": "POR_Panamera_10",
+  "pi": 0.687643,
+  "speed": 8.4222
+ },
+ "21183": {
+  "accel": 9.9597,
+  "braking": 10.0,
+  "cls": 9,
+  "handling": 10.0,
+  "launch": 8.7494,
+  "name": "AUD_2_R15TDI_09",
+  "pi": 1.0,
+  "speed": 9.3005
+ },
+ "21184": {
+  "accel": 7.2224,
+  "braking": 8.3971,
+  "cls": 5,
+  "handling": 8.3124,
+  "launch": 8.4666,
+  "name": "AUD_RS6_09",
+  "pi": 0.688264,
+  "speed": 8.9177
+ },
+ "21188": {
+  "accel": 8.1662,
+  "braking": 10.0,
+  "cls": 6,
+  "handling": 10.0,
+  "launch": 7.936,
+  "name": "MAS_GranTurismoMC_10",
+  "pi": 0.804289,
+  "speed": 7.6111
+ },
+ "21200": {
+  "accel": 8.8721,
+  "braking": 10.0,
+  "cls": 7,
+  "handling": 10.0,
+  "launch": 8.5363,
+  "name": "AUD_R8LMS_09",
+  "pi": 0.860095,
+  "speed": 7.7287
+ },
+ "21216": {
+  "accel": 6.8113,
+  "braking": 7.8463,
+  "cls": 4,
+  "handling": 8.0116,
+  "launch": 7.9426,
+  "name": "AUD_RS3FM_11",
+  "pi": 0.622649,
+  "speed": 6.2563
+ },
+ "21217": {
+  "accel": 7.3011,
+  "braking": 8.1477,
+  "cls": 5,
+  "handling": 8.2465,
+  "launch": 6.6127,
+  "name": "BMW_M6_10",
+  "pi": 0.67086,
+  "speed": 8.0233
+ },
+ "21225": {
+  "accel": 7.5473,
+  "braking": 7.5557,
+  "cls": 5,
+  "handling": 7.7707,
+  "launch": 6.2956,
+  "name": "MER_CL65AMG_10",
+  "pi": 0.681553,
+  "speed": 9.7932
+ },
+ "21229": {
+  "accel": 9.37695980072,
+  "braking": 10.0,
+  "cls": 9,
+  "handling": 10.0,
+  "launch": 8.507266998291,
+  "name": "MAZ_Furai_08",
+  "pi": 0.937784969807,
+  "speed": 6.376232147217
+ },
+ "21232": {
+  "accel": 7.7011,
+  "braking": 7.9255,
+  "cls": 5,
+  "handling": 7.9559,
+  "launch": 8.6641,
+  "name": "BEN_ContinentalSS_10",
+  "pi": 0.696696,
+  "speed": 9.9236
+ },
+ "21238": {
+  "accel": 7.0369,
+  "braking": 7.3914,
+  "cls": 4,
+  "handling": 7.4787,
+  "launch": 8.2006,
+  "name": "BMW_X6M_10",
+  "pi": 0.640303,
+  "speed": 7.2009
+ },
+ "21242": {
+  "accel": 8.4168,
+  "braking": 9.1339,
+  "cls": 6,
+  "handling": 9.2403,
+  "launch": 7.2621,
+  "name": "BER_Mantide_10",
+  "pi": 0.786758,
+  "speed": 10.0
+ },
+ "21246": {
+  "accel": 8.9172,
+  "braking": 10.0,
+  "cls": 7,
+  "handling": 10.0,
+  "launch": 8.2549,
+  "name": "MOS_MT900S_10",
+  "pi": 0.852989,
+  "speed": 8.5105
+ },
+ "21258": {
+  "accel": 5.6067,
+  "braking": 7.3979,
+  "cls": 3,
+  "handling": 7.8174,
+  "launch": 6.1398,
+  "name": "FOR_FusionSport_10",
+  "pi": 0.541375,
+  "speed": 5.6596
+ },
+ "21264": {
+  "accel": 6.258445262909,
+  "braking": 7.973514080048,
+  "cls": 3,
+  "handling": 8.363453865051,
+  "launch": 5.767560005188,
+  "name": "REN_Clio200Cup_10",
+  "pi": 0.566341996193,
+  "speed": 4.417142391205
+ },
+ "21268": {
+  "accel": 7.151,
+  "braking": 8.2391,
+  "cls": 4,
+  "handling": 8.4143,
+  "launch": 6.7974,
+  "name": "BMW_MCoupe_02",
+  "pi": 0.649977,
+  "speed": 6.2178
+ },
+ "21313": {
+  "accel": 9.3578,
+  "braking": 8.8591,
+  "cls": 6,
+  "handling": 8.9255,
+  "launch": 8.4549,
+  "name": "TES_RoadsterS_11",
+  "pi": 0.778678,
+  "speed": 3.0
+ },
+ "21316": {
+  "accel": 8.7821,
+  "braking": 10.0,
+  "cls": 7,
+  "handling": 10.0,
+  "launch": 7.964,
+  "name": "BMW_Z4GT3_10",
+  "pi": 0.840313,
+  "speed": 5.8056
+ },
+ "21318": {
+  "accel": 7.075,
+  "braking": 6.5385,
+  "cls": 4,
+  "handling": 7.374,
+  "launch": 5.8609,
+  "name": "FER_365GTB4_68",
+  "pi": 0.601401,
+  "speed": 6.7426
+ },
+ "21319": {
+  "accel": 8.7274,
+  "braking": 9.4638,
+  "cls": 7,
+  "handling": 9.3334,
+  "launch": 7.6291,
+  "name": "FER_599GTO_11",
+  "pi": 0.811722,
+  "speed": 8.8748
+ },
+ "21325": {
+  "accel": 6.1413,
+  "braking": 8.0049,
+  "cls": 3,
+  "handling": 8.2508,
+  "launch": 5.8327,
+  "name": "ALF_GiuliettaFM_11",
+  "pi": 0.579471,
+  "speed": 5.0714
+ },
+ "21327": {
+  "accel": 7.3282,
+  "braking": 7.9657,
+  "cls": 4,
+  "handling": 8.1345,
+  "launch": 6.7975,
+  "name": "BMW_Z8_00",
+  "pi": 0.646969,
+  "speed": 6.4924
+ },
+ "21357": {
+  "accel": 3.3421,
+  "braking": 7.3526,
+  "cls": 1,
+  "handling": 7.8892,
+  "launch": 3.8135,
+  "name": "CIT_C1_11",
+  "pi": 0.296854,
+  "speed": 3.0
+ },
+ "21358": {
+  "accel": 3.0,
+  "braking": 7.664175987244,
+  "cls": 1,
+  "handling": 8.107613563538,
+  "launch": 3.165151119232,
+  "name": "FOR_KaFM_11",
+  "pi": 0.294242888689,
+  "speed": 3.0
+ },
+ "21366": {
+  "accel": 4.1639,
+  "braking": 7.1777,
+  "cls": 1,
+  "handling": 7.7971,
+  "launch": 3.0419,
+  "name": "LEX_CT200h_11",
+  "pi": 0.424789,
+  "speed": 3.3441
+ },
+ "21367": {
+  "accel": 7.2459,
+  "braking": 7.6722,
+  "cls": 4,
+  "handling": 8.0506,
+  "launch": 6.3481,
+  "name": "BMW_M5E39_03",
+  "pi": 0.649119,
+  "speed": 8.0374
+ },
+ "21370": {
+  "accel": 6.262,
+  "braking": 7.6876,
+  "cls": 3,
+  "handling": 8.0843,
+  "launch": 7.096,
+  "name": "AUD_RS2_95",
+  "pi": 0.594925,
+  "speed": 5.932
+ },
+ "21390": {
+  "accel": 9.0739,
+  "braking": 10.0,
+  "cls": 7,
+  "handling": 10.0,
+  "launch": 8.7214,
+  "name": "FER_458Challenge_11",
+  "pi": 0.851176,
+  "speed": 7.9278
+ },
+ "21414": {
+  "accel": 8.5748,
+  "braking": 10.0,
+  "cls": 7,
+  "handling": 10.0,
+  "launch": 7.27,
+  "name": "HOL_88_CommodoreVE_11",
+  "pi": 0.832593,
+  "speed": 7.2787
+ },
+ "21437": {
+  "accel": 9.215494155884,
+  "braking": 10.0,
+  "cls": 9,
+  "handling": 10.0,
+  "launch": 8.090931892395,
+  "name": "LAM_008_Gallardo_11",
+  "pi": 0.900332510471,
+  "speed": 7.266136169434
+ },
+ "21445": {
+  "accel": 10.0,
+  "braking": 10.0,
+  "cls": 9,
+  "handling": 10.0,
+  "launch": 9.0166,
+  "name": "PEU_10_908_11",
+  "pi": 1.0,
+  "speed": 9.2641
+ },
+ "21458": {
+  "accel": 10.0,
+  "braking": 10.0,
+  "cls": 9,
+  "handling": 10.0,
+  "launch": 9.9341,
+  "name": "SUZ_1_SX4_11",
+  "pi": 0.942759,
+  "speed": 5.1652
+ },
+ "21473": {
+  "accel": 8.7215,
+  "braking": 10.0,
+  "cls": 7,
+  "handling": 10.0,
+  "launch": 7.6327,
+  "name": "CHE_2_MonteCarloSS_11",
+  "pi": 0.845161,
+  "speed": 9.2171
+ },
+ "21479": {
+  "accel": 4.912168979645,
+  "braking": 7.79257774353,
+  "cls": 2,
+  "handling": 8.203527450562,
+  "launch": 5.457359790802,
+  "name": "PON_FieroGT_88",
+  "pi": 0.481980502605,
+  "speed": 3.360528945923
+ },
+ "21492": {
+  "accel": 7.3562,
+  "braking": 7.7507,
+  "cls": 5,
+  "handling": 7.8891,
+  "launch": 8.5698,
+  "name": "BEN_PMContinental_11",
+  "pi": 0.67708,
+  "speed": 9.2958
+ },
+ "21495": {
+  "accel": 7.3324,
+  "braking": 8.2558,
+  "cls": 5,
+  "handling": 8.3879,
+  "launch": 6.6096,
+  "name": "DOD_RampageChallenger_11",
+  "pi": 0.652048,
+  "speed": 7.2475
+ },
+ "21502": {
+  "accel": 6.92883682251,
+  "braking": 8.382962226868,
+  "cls": 4,
+  "handling": 8.561416625977,
+  "launch": 6.58372592926,
+  "name": "BMW_M1Design_81",
+  "pi": 0.62814193964,
+  "speed": 5.457065582275
+ },
+ "21503": {
+  "accel": 7.5417,
+  "braking": 7.9256,
+  "cls": 5,
+  "handling": 8.2515,
+  "launch": 6.4627,
+  "name": "BMW_M5Design_12",
+  "pi": 0.690659,
+  "speed": 8.141
+ },
+ "21522": {
+  "accel": 5.084,
+  "braking": 7.2093,
+  "cls": 2,
+  "handling": 7.3107,
+  "launch": 5.4228,
+  "name": "JEE_Wrangler_12",
+  "pi": 0.475616,
+  "speed": 3.2513
+ },
+ "21541": {
+  "accel": 7.4447,
+  "braking": 8.5277,
+  "cls": 5,
+  "handling": 8.6757,
+  "launch": 7.3798,
+  "name": "POR_CaymanR_12",
+  "pi": 0.680835,
+  "speed": 7.1184
+ },
+ "21542": {
+  "accel": 7.2937,
+  "braking": 8.2098,
+  "cls": 5,
+  "handling": 7.8981,
+  "launch": 8.6883,
+  "name": "POR_Cayenne_12",
+  "pi": 0.671116,
+  "speed": 6.7235
+ },
+ "21637": {
+  "accel": 8.7813,
+  "braking": 10.0,
+  "cls": 7,
+  "handling": 10.0,
+  "launch": 7.9364,
+  "name": "VIP_93_Viper_13",
+  "pi": 0.862254,
+  "speed": 6.6524
+ }
+}

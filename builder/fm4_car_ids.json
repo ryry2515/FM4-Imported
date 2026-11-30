@@ -1,0 +1,3397 @@
+{
+ "247": {
+  "id": 247,
+  "media": "TOY_2000GT_69",
+  "why": "FM4 id"
+ },
+ "248": {
+  "id": 248,
+  "media": "PEU_206RC_04",
+  "why": "FM4 id"
+ },
+ "249": {
+  "id": 50249,
+  "media": "FER_250GTO_64",
+  "why": "same car stays in the game: FH1 fer_250gto_64"
+ },
+ "251": {
+  "id": 251,
+  "media": "MER_300SL_54",
+  "why": "UDLC's id (same car)"
+ },
+ "252": {
+  "id": 252,
+  "media": "FER_330P4_67",
+  "why": "FM4 id"
+ },
+ "253": {
+  "id": 253,
+  "media": "FER_355Berlinetta_94",
+  "why": "FM4 id"
+ },
+ "254": {
+  "id": 254,
+  "media": "FER_360_99",
+  "why": "FM4 id"
+ },
+ "255": {
+  "id": 255,
+  "media": "FER_512TR_91",
+  "why": "FM4 id"
+ },
+ "257": {
+  "id": 257,
+  "media": "FER_575_02",
+  "why": "UDLC's id (same car)"
+ },
+ "258": {
+  "id": 258,
+  "media": "FER_612_04",
+  "why": "FM4 id"
+ },
+ "260": {
+  "id": 260,
+  "media": "POR_CarreraRS_73",
+  "why": "FM4 id"
+ },
+ "261": {
+  "id": 261,
+  "media": "POR_911GT2_95",
+  "why": "FM4 id"
+ },
+ "262": {
+  "id": 262,
+  "media": "POR_996GT3_04",
+  "why": "FM4 id"
+ },
+ "263": {
+  "id": 263,
+  "media": "POR_997GT3_07",
+  "why": "FM4 id"
+ },
+ "264": {
+  "id": 264,
+  "media": "POR_997Turbo_07",
+  "why": "FM4 id"
+ },
+ "265": {
+  "id": 265,
+  "media": "POR_911Turbo_82",
+  "why": "FM4 id"
+ },
+ "266": {
+  "id": 266,
+  "media": "POR_914_70",
+  "why": "FM4 id"
+ },
+ "267": {
+  "id": 267,
+  "media": "SAA_93Aero_02",
+  "why": "FM4 id"
+ },
+ "268": {
+  "id": 268,
+  "media": "POR_944Turbo_89",
+  "why": "FM4 id"
+ },
+ "269": {
+  "id": 269,
+  "media": "POR_959_87",
+  "why": "FM4 id"
+ },
+ "276": {
+  "id": 276,
+  "media": "TOY_Altezza_04",
+  "why": "FM4 id"
+ },
+ "278": {
+  "id": 278,
+  "media": "VAU_AstraVXR_06",
+  "why": "FM4 id"
+ },
+ "280": {
+  "id": 280,
+  "media": "MAZ_AxelaSport_05",
+  "why": "FM4 id"
+ },
+ "281": {
+  "id": 281,
+  "media": "PLY_Barracuda_68",
+  "why": "FM4 id"
+ },
+ "282": {
+  "id": 50282,
+  "media": "VW_Beetle_04",
+  "why": "same car stays in the game: FH1 vw_beetle_04"
+ },
+ "283": {
+  "id": 283,
+  "media": "VW_BoraVR6_03",
+  "why": "UDLC's id (same car)"
+ },
+ "286": {
+  "id": 286,
+  "media": "MER_C32AMG_04",
+  "why": "UDLC's id (same car)"
+ },
+ "287": {
+  "id": 287,
+  "media": "CHE_Camaro35thAnniversary_02",
+  "why": "FM4 id"
+ },
+ "289": {
+  "id": 50289,
+  "media": "CHE_CamaroSS_69",
+  "why": "same car stays in the game: FH1 che_camaross_69"
+ },
+ "290": {
+  "id": 290,
+  "media": "CHE_CamaroZ28_69",
+  "why": "FM4 id"
+ },
+ "291": {
+  "id": 291,
+  "media": "LOT_Carlton_89",
+  "why": "UDLC's id (same car)"
+ },
+ "292": {
+  "id": 292,
+  "media": "POR_CarreraGT_03",
+  "why": "FM4 id"
+ },
+ "294": {
+  "id": 294,
+  "media": "KOE_CC8_02",
+  "why": "FM4 id"
+ },
+ "295": {
+  "id": 295,
+  "media": "TOY_CelicaSSI_03",
+  "why": "FM4 id"
+ },
+ "296": {
+  "id": 296,
+  "media": "TVR_Cerbera_98",
+  "why": "FM4 id"
+ },
+ "297": {
+  "id": 297,
+  "media": "FER_360Challenge_03",
+  "why": "UDLC's id (same car)"
+ },
+ "298": {
+  "id": 298,
+  "media": "DOD_ChargerSRT8_06",
+  "why": "FM4 id"
+ },
+ "299": {
+  "id": 299,
+  "media": "CHE_Chevelle_70",
+  "why": "UDLC's id (same car)"
+ },
+ "300": {
+  "id": 300,
+  "media": "HON_CivicVti_94",
+  "why": "FM4 id"
+ },
+ "301": {
+  "id": 301,
+  "media": "HON_CivicSi_99",
+  "why": "FM4 id"
+ },
+ "302": {
+  "id": 50302,
+  "media": "HON_CivicR_04",
+  "why": "same car stays in the game: FH1 hon_civicr_04"
+ },
+ "303": {
+  "id": 303,
+  "media": "MER_CLK55AMG_03",
+  "why": "FM4 id"
+ },
+ "306": {
+  "id": 50306,
+  "media": "SHE_Cobra427_65",
+  "why": "same car stays in the game: FH1 DLC she_cobra427_65"
+ },
+ "307": {
+  "id": 307,
+  "media": "BEN_Continental_04",
+  "why": "FM4 id"
+ },
+ "308": {
+  "id": 308,
+  "media": "MIN_CooperS_03",
+  "why": "FM4 id"
+ },
+ "309": {
+  "id": 50309,
+  "media": "VW_Corrado_95",
+  "why": "same car stays in the game: FH1 vw_corrado_95"
+ },
+ "310": {
+  "id": 310,
+  "media": "CHE_CorvetteGrandSport_96",
+  "why": "FM4 id"
+ },
+ "312": {
+  "id": 50312,
+  "media": "CHE_CorvetteStingray_67",
+  "why": "same car stays in the game: FH1 che_corvettestingray_67"
+ },
+ "313": {
+  "id": 313,
+  "media": "CHE_CorvetteZ06_06",
+  "why": "FM4 id"
+ },
+ "314": {
+  "id": 314,
+  "media": "CHE_CorvetteZ06_02",
+  "why": "FM4 id"
+ },
+ "315": {
+  "id": 315,
+  "media": "CHE_CorvetteZR1_70",
+  "why": "UDLC's id (same car)"
+ },
+ "316": {
+  "id": 50316,
+  "media": "LAM_Countach_88",
+  "why": "same car stays in the game: FH1 lam_countach_88"
+ },
+ "317": {
+  "id": 317,
+  "media": "MAS_GranSport_06",
+  "why": "FM4 id"
+ },
+ "318": {
+  "id": 318,
+  "media": "CHR_Crossfire_06",
+  "why": "FM4 id"
+ },
+ "319": {
+  "id": 319,
+  "media": "HON_CRXDelSol_95",
+  "why": "FM4 id"
+ },
+ "320": {
+  "id": 320,
+  "media": "HON_CRXsi_91",
+  "why": "UDLC's id (same car)"
+ },
+ "321": {
+  "id": 321,
+  "media": "CAD_CTSV_04",
+  "why": "FM4 id"
+ },
+ "322": {
+  "id": 322,
+  "media": "AST_DB9_05",
+  "why": "FM4 id"
+ },
+ "323": {
+  "id": 50323,
+  "media": "LAN_Delta_92",
+  "why": "same car stays in the game: FH1 lan_delta_92"
+ },
+ "324": {
+  "id": 324,
+  "media": "LAM_DiabloGTR_99",
+  "why": "FM4 id"
+ },
+ "325": {
+  "id": 50325,
+  "media": "LAM_DiabloSV_97",
+  "why": "same car stays in the game: FH1 lam_diablosv_97"
+ },
+ "326": {
+  "id": 326,
+  "media": "FER_Dino246_69",
+  "why": "UDLC's id (same car)"
+ },
+ "327": {
+  "id": 327,
+  "media": "MIT_EclipseGSX_95",
+  "why": "FM4 id"
+ },
+ "328": {
+  "id": 328,
+  "media": "MIT_EclipseGT_06",
+  "why": "FM4 id"
+ },
+ "329": {
+  "id": 329,
+  "media": "MIT_EclipseGTS_03",
+  "why": "FM4 id"
+ },
+ "330": {
+  "id": 330,
+  "media": "LOT_ElanSprint_72",
+  "why": "UDLC's id (same car)"
+ },
+ "331": {
+  "id": 331,
+  "media": "LOT_Elise111S_05",
+  "why": "FM4 id"
+ },
+ "333": {
+  "id": 50333,
+  "media": "FER_Enzo_02",
+  "why": "same car stays in the game: FH1 fer_enzo_02"
+ },
+ "334": {
+  "id": 334,
+  "media": "PAN_Esperante_05",
+  "why": "FM4 id"
+ },
+ "335": {
+  "id": 335,
+  "media": "LOT_Esprit_02",
+  "why": "UDLC's id (same car)"
+ },
+ "336": {
+  "id": 50336,
+  "media": "JAG_Etype_61",
+  "why": "same car stays in the game: FH1 jag_etype_61"
+ },
+ "338": {
+  "id": 50338,
+  "media": "MCL_F1GT_97",
+  "why": "same car stays in the game: FH1 mcl_f1gt_97"
+ },
+ "339": {
+  "id": 50339,
+  "media": "FER_355Challenge_95",
+  "why": "same car stays in the game: FH1 fer_355challenge_95"
+ },
+ "340": {
+  "id": 50340,
+  "media": "FER_F40_87",
+  "why": "same car stays in the game: FH1 fer_f40_87"
+ },
+ "341": {
+  "id": 341,
+  "media": "FER_F430_04",
+  "why": "FM4 id"
+ },
+ "342": {
+  "id": 50342,
+  "media": "FER_F50_95",
+  "why": "same car stays in the game: FH1 fer_f50_95"
+ },
+ "343": {
+  "id": 50343,
+  "media": "NIS_Fairlady432Z_69",
+  "why": "same car stays in the game: FH1 nis_fairlady432z_69"
+ },
+ "344": {
+  "id": 344,
+  "media": "NIS_FairladyZ_03",
+  "why": "FM4 id"
+ },
+ "345": {
+  "id": 345,
+  "media": "NIS_FairladyZvSTwinTurbo_94",
+  "why": "FM4 id"
+ },
+ "346": {
+  "id": 50346,
+  "media": "FOR_FocusSVT_03",
+  "why": "same car stays in the game: FH1 DLC for_focussvt_03"
+ },
+ "348": {
+  "id": 50348,
+  "media": "FOR_GT_05",
+  "why": "same car stays in the game: FH1 for_gt_05"
+ },
+ "349": {
+  "id": 349,
+  "media": "MIT_FTO_98",
+  "why": "FM4 id"
+ },
+ "350": {
+  "id": 350,
+  "media": "INF_G35Coupe_03",
+  "why": "FM4 id"
+ },
+ "351": {
+  "id": 351,
+  "media": "LAM_Gallardo_05",
+  "why": "FM4 id"
+ },
+ "352": {
+  "id": 352,
+  "media": "VW_GolfGTi_06",
+  "why": "FM4 id"
+ },
+ "353": {
+  "id": 50353,
+  "media": "VW_GolfGTi16vMk2_92",
+  "why": "same car stays in the game: FH1 vw_golfgti16vmk2_92"
+ },
+ "354": {
+  "id": 354,
+  "media": "VW_GolfR32_03",
+  "why": "UDLC's id (same car)"
+ },
+ "355": {
+  "id": 50355,
+  "media": "FOR_GT40_66",
+  "why": "same car stays in the game: FH1 for_gt40_66"
+ },
+ "357": {
+  "id": 357,
+  "media": "MIT_GTO_97",
+  "why": "FM4 id"
+ },
+ "358": {
+  "id": 50358,
+  "media": "FER_GTO_84",
+  "why": "same car stays in the game: FH1 fer_gto_84"
+ },
+ "361": {
+  "id": 361,
+  "media": "MIT_HKS_06",
+  "why": "FM4 id"
+ },
+ "363": {
+  "id": 50363,
+  "media": "SUB_Impreza22b_98",
+  "why": "same car stays in the game: FH1 sub_impreza22b_98"
+ },
+ "364": {
+  "id": 364,
+  "media": "SUB_WRXSTi_04",
+  "why": "FM4 id"
+ },
+ "365": {
+  "id": 50365,
+  "media": "SUB_WRXSTi_05",
+  "why": "same car stays in the game: FH1 DLC sub_wrxsti_05"
+ },
+ "368": {
+  "id": 368,
+  "media": "ACU_IntegraR_01",
+  "why": "UDLC's id (same car)"
+ },
+ "369": {
+  "id": 50369,
+  "media": "HON_IntegraR_02",
+  "why": "same car stays in the game: FH1 hon_integrar_02"
+ },
+ "370": {
+  "id": 370,
+  "media": "HON_IntegraR_00",
+  "why": "FM4 id"
+ },
+ "371": {
+  "id": 371,
+  "media": "SAT_Ion_06",
+  "why": "FM4 id"
+ },
+ "372": {
+  "id": 372,
+  "media": "LEX_IS300_03",
+  "why": "FM4 id"
+ },
+ "373": {
+  "id": 373,
+  "media": "LEX_IS350_06",
+  "why": "FM4 id"
+ },
+ "374": {
+  "id": 374,
+  "media": "MIT_LancerEvoIXMR_06",
+  "why": "FM4 id"
+ },
+ "375": {
+  "id": 50375,
+  "media": "MIT_LancerEvoVIGSR_99",
+  "why": "same car stays in the game: FH1 mit_lancerevovigsr_99"
+ },
+ "378": {
+  "id": 50378,
+  "media": "MIT_LancerEvoVIIIMR_04",
+  "why": "same car stays in the game: FH1 DLC mit_lancerevoviiimr_04"
+ },
+ "379": {
+  "id": 379,
+  "media": "SUB_LegacyB4GT_05",
+  "why": "UDLC's id (same car)"
+ },
+ "380": {
+  "id": 380,
+  "media": "SEA_LeonCupraR_03",
+  "why": "FM4 id"
+ },
+ "382": {
+  "id": 382,
+  "media": "BMW_E36M3_97",
+  "why": "UDLC's id (same car)"
+ },
+ "383": {
+  "id": 383,
+  "media": "BMW_E46M3_05",
+  "why": "FM4 id"
+ },
+ "388": {
+  "id": 388,
+  "media": "MAZ_FamiliaMazdaspeed_01",
+  "why": "FM4 id"
+ },
+ "389": {
+  "id": 389,
+  "media": "MAZ_RoadsterMazdaspeed_01",
+  "why": "FM4 id"
+ },
+ "390": {
+  "id": 390,
+  "media": "MAS_15_MC12_05",
+  "why": "FM4 id"
+ },
+ "391": {
+  "id": 391,
+  "media": "MAS_MC12_04",
+  "why": "UDLC's id (same car)"
+ },
+ "394": {
+  "id": 394,
+  "media": "NIS_SkylineMinesR32_93",
+  "why": "FM4 id"
+ },
+ "395": {
+  "id": 395,
+  "media": "NIS_SkylineMinesR34_02",
+  "why": "FM4 id"
+ },
+ "397": {
+  "id": 397,
+  "media": "VAU_MonaroVXR_05",
+  "why": "FM4 id"
+ },
+ "398": {
+  "id": 398,
+  "media": "TOY_MR2GT_95",
+  "why": "UDLC's id (same car)"
+ },
+ "399": {
+  "id": 399,
+  "media": "TOY_MRS_02",
+  "why": "FM4 id"
+ },
+ "400": {
+  "id": 400,
+  "media": "HON_CivicMugen_04",
+  "why": "FM4 id"
+ },
+ "401": {
+  "id": 401,
+  "media": "HON_IntegraMugen_02",
+  "why": "FM4 id"
+ },
+ "403": {
+  "id": 403,
+  "media": "LAM_Murcielago_05",
+  "why": "FM4 id"
+ },
+ "404": {
+  "id": 50404,
+  "media": "FOR_MustangBOSS429_70",
+  "why": "same car stays in the game: FH1 for_mustangboss429_70"
+ },
+ "405": {
+  "id": 405,
+  "media": "FOR_MustangCobraR_00",
+  "why": "UDLC's id (same car)"
+ },
+ "406": {
+  "id": 406,
+  "media": "FOR_MustangGT_05",
+  "why": "FM4 id"
+ },
+ "407": {
+  "id": 407,
+  "media": "ACU_NSX_05",
+  "why": "FM4 id"
+ },
+ "408": {
+  "id": 408,
+  "media": "ACU_NSX_97",
+  "why": "FM4 id"
+ },
+ "411": {
+  "id": 411,
+  "media": "HON_NSXR_05",
+  "why": "FM4 id"
+ },
+ "412": {
+  "id": 412,
+  "media": "HON_NSXR_92",
+  "why": "UDLC's id (same car)"
+ },
+ "413": {
+  "id": 413,
+  "media": "HON_PreludeSiR_00",
+  "why": "FM4 id"
+ },
+ "414": {
+  "id": 50414,
+  "media": "CHR_PTCruiser_04",
+  "why": "same car stays in the game: FH1 chr_ptcruiser_04"
+ },
+ "415": {
+  "id": 415,
+  "media": "AUD_2_R8_06",
+  "why": "FM4 id"
+ },
+ "417": {
+  "id": 417,
+  "media": "BUI_RegalGNX_87",
+  "why": "UDLC's id (same car)"
+ },
+ "419": {
+  "id": 50419,
+  "media": "AUD_RS4_06",
+  "why": "same car stays in the game: FH1 aud_rs4_06"
+ },
+ "420": {
+  "id": 420,
+  "media": "AUD_RS6_03",
+  "why": "FM4 id"
+ },
+ "422": {
+  "id": 422,
+  "media": "ACU_RSXTypeS_02",
+  "why": "UDLC's id (same car)"
+ },
+ "423": {
+  "id": 423,
+  "media": "MAZ_RX7_90",
+  "why": "FM4 id"
+ },
+ "424": {
+  "id": 50424,
+  "media": "MAZ_RX7_97",
+  "why": "same car stays in the game: FH1 maz_rx7_97"
+ },
+ "425": {
+  "id": 425,
+  "media": "MAZ_RX7SpiritR_02",
+  "why": "FM4 id"
+ },
+ "426": {
+  "id": 50426,
+  "media": "MAZ_RX8Mazdaspeed_04",
+  "why": "same car stays in the game: FH1 maz_rx8mazdaspeed_04"
+ },
+ "427": {
+  "id": 50427,
+  "media": "HON_S2000_03",
+  "why": "same car stays in the game: FH1 hon_s2000_03"
+ },
+ "428": {
+  "id": 428,
+  "media": "AUD_S4_04",
+  "why": "UDLC's id (same car)"
+ },
+ "429": {
+  "id": 429,
+  "media": "AUD_S4_00",
+  "why": "FM4 id"
+ },
+ "430": {
+  "id": 430,
+  "media": "VOL_S60R_04",
+  "why": "FM4 id"
+ },
+ "432": {
+  "id": 50432,
+  "media": "SAL_S7_04",
+  "why": "same car stays in the game: FH1 sal_s7_04"
+ },
+ "433": {
+  "id": 50433,
+  "media": "TVR_Sagaris_05",
+  "why": "same car stays in the game: FH1 tvr_sagaris_05"
+ },
+ "434": {
+  "id": 434,
+  "media": "SAL_S281_00",
+  "why": "FM4 id"
+ },
+ "435": {
+  "id": 435,
+  "media": "SAL_S281_06",
+  "why": "FM4 id"
+ },
+ "436": {
+  "id": 436,
+  "media": "LEX_SC430_02",
+  "why": "FM4 id"
+ },
+ "437": {
+  "id": 437,
+  "media": "SHE_Series1_99",
+  "why": "FM4 id"
+ },
+ "438": {
+  "id": 438,
+  "media": "SHE_GT500KR_68",
+  "why": "FM4 id"
+ },
+ "439": {
+  "id": 439,
+  "media": "NIS_SilviaK_92",
+  "why": "UDLC's id (same car)"
+ },
+ "440": {
+  "id": 440,
+  "media": "NIS_SilviaKs_94",
+  "why": "FM4 id"
+ },
+ "441": {
+  "id": 50441,
+  "media": "NIS_SilviaSpecR_00",
+  "why": "same car stays in the game: FH1 nis_silviaspecr_00"
+ },
+ "443": {
+  "id": 443,
+  "media": "NIS_Skyline350GT_03",
+  "why": "FM4 id"
+ },
+ "444": {
+  "id": 444,
+  "media": "NIS_SkylineGTR_93",
+  "why": "UDLC's id (same car)"
+ },
+ "445": {
+  "id": 50445,
+  "media": "NIS_SkylineGTRVSpecII_02",
+  "why": "same car stays in the game: FH1 nis_skylinegtrvspecii_02"
+ },
+ "447": {
+  "id": 50447,
+  "media": "MER_SLR_05",
+  "why": "same car stays in the game: FH1 DLC mer_slr_05"
+ },
+ "448": {
+  "id": 448,
+  "media": "TOY_Soarer430_02",
+  "why": "FM4 id"
+ },
+ "451": {
+  "id": 451,
+  "media": "OPE_Speedster_04",
+  "why": "FM4 id"
+ },
+ "453": {
+  "id": 453,
+  "media": "REN_Clio_03",
+  "why": "UDLC's id (same car)"
+ },
+ "454": {
+  "id": 50454,
+  "media": "LOT_Exige240_06",
+  "why": "same car stays in the game: FH1 lot_exige240_06"
+ },
+ "455": {
+  "id": 50455,
+  "media": "TOY_Sprinter_85",
+  "why": "same car stays in the game: FH1 toy_sprinter_85"
+ },
+ "457": {
+  "id": 457,
+  "media": "DOD_StealthTurbo_96",
+  "why": "FM4 id"
+ },
+ "458": {
+  "id": 50458,
+  "media": "LAN_Stratos_74",
+  "why": "same car stays in the game: FH1 lan_stratos_74"
+ },
+ "460": {
+  "id": 460,
+  "media": "TOY_Supra20GT_92",
+  "why": "FM4 id"
+ },
+ "461": {
+  "id": 50461,
+  "media": "TOY_SupraRZ_98",
+  "why": "same car stays in the game: FH1 toy_suprarz_98"
+ },
+ "462": {
+  "id": 462,
+  "media": "EAG_Talon_98",
+  "why": "FM4 id"
+ },
+ "463": {
+  "id": 463,
+  "media": "SCI_tC_05",
+  "why": "FM4 id"
+ },
+ "469": {
+  "id": 469,
+  "media": "AUD_TT_04",
+  "why": "FM4 id"
+ },
+ "470": {
+  "id": 470,
+  "media": "AUD_8_TTR_04",
+  "why": "FM4 id"
+ },
+ "473": {
+  "id": 473,
+  "media": "NIS_TopSecretSilvia_00",
+  "why": "FM4 id"
+ },
+ "475": {
+  "id": 475,
+  "media": "TOY_TopSecretSupra_98",
+  "why": "FM4 id"
+ },
+ "477": {
+  "id": 477,
+  "media": "TVR_TuscanS_01",
+  "why": "FM4 id"
+ },
+ "478": {
+  "id": 478,
+  "media": "HYU_TuscaniElisa_03",
+  "why": "FM4 id"
+ },
+ "479": {
+  "id": 479,
+  "media": "AST_Vanquish_01",
+  "why": "FM4 id"
+ },
+ "482": {
+  "id": 482,
+  "media": "DOD_ViperCC_03",
+  "why": "FM4 id"
+ },
+ "483": {
+  "id": 483,
+  "media": "DOD_ViperGTSACR_99",
+  "why": "UDLC's id (same car)"
+ },
+ "484": {
+  "id": 484,
+  "media": "DOD_ViperSRT10_03",
+  "why": "FM4 id"
+ },
+ "487": {
+  "id": 487,
+  "media": "VAU_VX220_04",
+  "why": "FM4 id"
+ },
+ "489": {
+  "id": 489,
+  "media": "JAG_XJ220_93",
+  "why": "UDLC's id (same car)"
+ },
+ "492": {
+  "id": 492,
+  "media": "PAG_ZondaC12_99",
+  "why": "FM4 id"
+ },
+ "498": {
+  "id": 498,
+  "media": "BEN_7_Speed8_03",
+  "why": "FM4 id"
+ },
+ "499": {
+  "id": 499,
+  "media": "BMW_2_M3GTR_05",
+  "why": "FM4 id"
+ },
+ "501": {
+  "id": 501,
+  "media": "MCL_43_McLarenF1GTR_97",
+  "why": "FM4 id"
+ },
+ "505": {
+  "id": 505,
+  "media": "BMW_15_LMR_99",
+  "why": "FM4 id"
+ },
+ "507": {
+  "id": 507,
+  "media": "CAD_6_LMP_02",
+  "why": "FM4 id"
+ },
+ "508": {
+  "id": 508,
+  "media": "CHE_3_CorvetteC5R_04",
+  "why": "FM4 id"
+ },
+ "509": {
+  "id": 509,
+  "media": "CHE_4_CorvetteC6R_06",
+  "why": "FM4 id"
+ },
+ "513": {
+  "id": 50513,
+  "media": "DOD_ChargerRT_69",
+  "why": "same car stays in the game: FH1 dod_chargerrt_69"
+ },
+ "515": {
+  "id": 515,
+  "media": "DOD_126_ViperGTSR_03",
+  "why": "FM4 id"
+ },
+ "524": {
+  "id": 524,
+  "media": "FER_12_333SP_98",
+  "why": "FM4 id"
+ },
+ "526": {
+  "id": 526,
+  "media": "HON_18_NSX_05",
+  "why": "FM4 id"
+ },
+ "531": {
+  "id": 531,
+  "media": "POR_26_GT1_98",
+  "why": "FM4 id"
+ },
+ "534": {
+  "id": 534,
+  "media": "POR_66_911GT3Cup_05",
+  "why": "FM4 id"
+ },
+ "536": {
+  "id": 536,
+  "media": "POR_31_911GT3RSR_05",
+  "why": "FM4 id"
+ },
+ "540": {
+  "id": 540,
+  "media": "POR_17_962C_87",
+  "why": "FM4 id"
+ },
+ "541": {
+  "id": 541,
+  "media": "NIS_3_FairladyZ_03",
+  "why": "FM4 id"
+ },
+ "542": {
+  "id": 542,
+  "media": "NIS_46_FairladyZ_05",
+  "why": "FM4 id"
+ },
+ "544": {
+  "id": 544,
+  "media": "NIS_32_R390GT1_98",
+  "why": "FM4 id"
+ },
+ "545": {
+  "id": 545,
+  "media": "NIS_12_Skyline_03",
+  "why": "FM4 id"
+ },
+ "546": {
+  "id": 546,
+  "media": "OPE_5_AstraV8_03",
+  "why": "FM4 id"
+ },
+ "547": {
+  "id": 547,
+  "media": "PAG_17_ZondaGR_03",
+  "why": "FM4 id"
+ },
+ "548": {
+  "id": 548,
+  "media": "PAN_51_Esperante_05",
+  "why": "FM4 id"
+ },
+ "549": {
+  "id": 549,
+  "media": "PAN_11_LMP_03",
+  "why": "FM4 id"
+ },
+ "550": {
+  "id": 550,
+  "media": "PEU_3_905EVO_93",
+  "why": "FM4 id"
+ },
+ "551": {
+  "id": 551,
+  "media": "SAL_2_S7_03",
+  "why": "FM4 id"
+ },
+ "554": {
+  "id": 554,
+  "media": "SUB_77_Impreza_03",
+  "why": "FM4 id"
+ },
+ "555": {
+  "id": 555,
+  "media": "TOY_3_GT1_99",
+  "why": "FM4 id"
+ },
+ "558": {
+  "id": 558,
+  "media": "TOY_6_Supra_05",
+  "why": "FM4 id"
+ },
+ "565": {
+  "id": 565,
+  "media": "BMW_M3GTR_05",
+  "why": "FM4 id"
+ },
+ "567": {
+  "id": 567,
+  "media": "NIS_R390_98",
+  "why": "FM4 id"
+ },
+ "568": {
+  "id": 568,
+  "media": "MER_CLKGTR_98",
+  "why": "FM4 id"
+ },
+ "569": {
+  "id": 50569,
+  "media": "HON_NSXRGT_05",
+  "why": "same car stays in the game: FH1 hon_nsxrgt_05"
+ },
+ "586": {
+  "id": 586,
+  "media": "SUB_S204_06",
+  "why": "FM4 id"
+ },
+ "588": {
+  "id": 588,
+  "media": "FER_62_F430GT_06",
+  "why": "FM4 id"
+ },
+ "614": {
+  "id": 614,
+  "media": "PEU_207RC_07",
+  "why": "FM4 id"
+ },
+ "615": {
+  "id": 615,
+  "media": "PEU_207Super2000_07",
+  "why": "FM4 id"
+ },
+ "616": {
+  "id": 616,
+  "media": "FOR_FocusST_06",
+  "why": "FM4 id"
+ },
+ "617": {
+  "id": 617,
+  "media": "SHE_GT500_07",
+  "why": "FM4 id"
+ },
+ "622": {
+  "id": 622,
+  "media": "NIS_Sentra_07",
+  "why": "FM4 id"
+ },
+ "624": {
+  "id": 624,
+  "media": "HON_CivicSi_06",
+  "why": "FM4 id"
+ },
+ "625": {
+  "id": 625,
+  "media": "HON_CivicTypeR_07",
+  "why": "FM4 id"
+ },
+ "626": {
+  "id": 626,
+  "media": "MAZ_Roadster_07",
+  "why": "FM4 id"
+ },
+ "628": {
+  "id": 628,
+  "media": "POR_997GT3RS_07",
+  "why": "FM4 id"
+ },
+ "629": {
+  "id": 629,
+  "media": "SAT_SkyRedLine_07",
+  "why": "FM4 id"
+ },
+ "631": {
+  "id": 631,
+  "media": "AST_007_DBR9_06",
+  "why": "FM4 id"
+ },
+ "633": {
+  "id": 50633,
+  "media": "AUD_SportQuattro_83",
+  "why": "same car stays in the game: FH1 aud_sportquattro_83"
+ },
+ "634": {
+  "id": 634,
+  "media": "REN_5Turbo_80",
+  "why": "UDLC's id (same car)"
+ },
+ "635": {
+  "id": 635,
+  "media": "REN_Clio197_07",
+  "why": "FM4 id"
+ },
+ "636": {
+  "id": 50636,
+  "media": "LAM_Miura_06",
+  "why": "same car stays in the game: FH1 DLC lam_miura_06"
+ },
+ "637": {
+  "id": 50637,
+  "media": "LAM_MiuraP400_67",
+  "why": "same car stays in the game: FH1 lam_miurap400_67"
+ },
+ "639": {
+  "id": 639,
+  "media": "DOD_ChallengerHemi_70",
+  "why": "UDLC's id (same car)"
+ },
+ "642": {
+  "id": 50642,
+  "media": "BMW_M3E30_91",
+  "why": "same car stays in the game: FH1 bmw_m3e30_91"
+ },
+ "657": {
+  "id": 657,
+  "media": "SEA_LeonSupercup_07",
+  "why": "FM4 id"
+ },
+ "658": {
+  "id": 658,
+  "media": "SEA_LeonCupra_07",
+  "why": "FM4 id"
+ },
+ "1002": {
+  "id": 1002,
+  "media": "AUD_R8_08",
+  "why": "FM4 id"
+ },
+ "1003": {
+  "id": 1003,
+  "media": "FER_599_06",
+  "why": "FM4 id"
+ },
+ "1004": {
+  "id": 1004,
+  "media": "LAM_Superleggera_07",
+  "why": "FM4 id"
+ },
+ "1005": {
+  "id": 1005,
+  "media": "PON_TransAm_73",
+  "why": "UDLC's id (same car)"
+ },
+ "1006": {
+  "id": 51006,
+  "media": "FER_FXX_05",
+  "why": "same car stays in the game: FH1 fer_fxx_05"
+ },
+ "1007": {
+  "id": 1007,
+  "media": "KOE_CCGT_08",
+  "why": "FM4 id"
+ },
+ "1008": {
+  "id": 1008,
+  "media": "AUD_TT_07",
+  "why": "FM4 id"
+ },
+ "1009": {
+  "id": 51009,
+  "media": "MIT_LancerEvoXGSR_08",
+  "why": "same car stays in the game: FH1 mit_lancerevoxgsr_08"
+ },
+ "1010": {
+  "id": 1010,
+  "media": "AUD_S5_DLC",
+  "why": "FM4 id"
+ },
+ "1011": {
+  "id": 51011,
+  "media": "BMW_M3E92_08",
+  "why": "same car stays in the game: FH1 bmw_m3e92_08"
+ },
+ "1012": {
+  "id": 1012,
+  "media": "BMW_30CSL_71",
+  "why": "FM4 id"
+ },
+ "1017": {
+  "id": 1017,
+  "media": "LAM_MurcielagoLP640_07",
+  "why": "FM4 id"
+ },
+ "1020": {
+  "id": 51020,
+  "media": "FER_F50GT_96",
+  "why": "same car stays in the game: FH1 fer_f50gt_96"
+ },
+ "1022": {
+  "id": 51022,
+  "media": "FER_F430Scuderia_07",
+  "why": "same car stays in the game: FH1 fer_f430scuderia_07"
+ },
+ "1023": {
+  "id": 51023,
+  "media": "FER_F40Competizione_89",
+  "why": "same car stays in the game: FH1 fer_f40competizione_89"
+ },
+ "1026": {
+  "id": 1026,
+  "media": "NIS_23_GTR_08",
+  "why": "FM4 id"
+ },
+ "1027": {
+  "id": 1027,
+  "media": "ACU_26_ARX01b_08",
+  "why": "FM4 id"
+ },
+ "1030": {
+  "id": 1030,
+  "media": "POR_7_RSSpyder_08",
+  "why": "FM4 id"
+ },
+ "1031": {
+  "id": 1031,
+  "media": "CHR_300C_08",
+  "why": "FM4 id"
+ },
+ "1032": {
+  "id": 51032,
+  "media": "ALF_8C_08",
+  "why": "same car stays in the game: FH1 alf_8c_08"
+ },
+ "1033": {
+  "id": 1033,
+  "media": "CHE_CamaroIROCZ_90",
+  "why": "UDLC's id (same car)"
+ },
+ "1034": {
+  "id": 1034,
+  "media": "TOY_CelicaST205_94",
+  "why": "UDLC's id (same car)"
+ },
+ "1035": {
+  "id": 1035,
+  "media": "DOD_ChallengerSRT8_09",
+  "why": "FM4 id"
+ },
+ "1036": {
+  "id": 1036,
+  "media": "CAD_CTSV_09",
+  "why": "FM4 id"
+ },
+ "1037": {
+  "id": 1037,
+  "media": "HON_FitSport_09",
+  "why": "FM4 id"
+ },
+ "1038": {
+  "id": 1038,
+  "media": "INF_G37Sport_08",
+  "why": "FM4 id"
+ },
+ "1040": {
+  "id": 1040,
+  "media": "BMW_M1_81",
+  "why": "UDLC's id (same car)"
+ },
+ "1041": {
+  "id": 1041,
+  "media": "FOR_MustangSVTCobraR_93",
+  "why": "UDLC's id (same car)"
+ },
+ "1042": {
+  "id": 51042,
+  "media": "NIS_Skyline2000GTR_71",
+  "why": "same car stays in the game: FH1 nis_skyline2000gtr_71"
+ },
+ "1043": {
+  "id": 1043,
+  "media": "NIS_SkylineGTRVSpec_95",
+  "why": "FM4 id"
+ },
+ "1045": {
+  "id": 1045,
+  "media": "PON_TransAmGTA_87",
+  "why": "UDLC's id (same car)"
+ },
+ "1046": {
+  "id": 1046,
+  "media": "DOD_ViperSRT10ACR_08",
+  "why": "FM4 id"
+ },
+ "1047": {
+  "id": 1047,
+  "media": "TOY_YarisS_08",
+  "why": "UDLC's id (same car)"
+ },
+ "1048": {
+  "id": 1048,
+  "media": "LR_RangeRover_08",
+  "why": "FM4 id"
+ },
+ "1049": {
+  "id": 1049,
+  "media": "SAL_S331Supercab_08",
+  "why": "FM4 id"
+ },
+ "1051": {
+  "id": 51051,
+  "media": "MER_ML63AMG_09",
+  "why": "same car stays in the game: FH1 mer_ml63amg_09"
+ },
+ "1052": {
+  "id": 1052,
+  "media": "DOD_RamSRT10_06",
+  "why": "FM4 id"
+ },
+ "1053": {
+  "id": 1053,
+  "media": "AUD_Q7_09",
+  "why": "FM4 id"
+ },
+ "1058": {
+  "id": 1058,
+  "media": "NIS_Versa_09",
+  "why": "FM4 id"
+ },
+ "1059": {
+  "id": 1059,
+  "media": "BMW_Z4MCoupe_08",
+  "why": "FM4 id"
+ },
+ "1060": {
+  "id": 1060,
+  "media": "SUB_WRXSTi_08",
+  "why": "UDLC's id (same car)"
+ },
+ "1061": {
+  "id": 1061,
+  "media": "SCI_xD_09",
+  "why": "FM4 id"
+ },
+ "1062": {
+  "id": 51062,
+  "media": "FER_California_09",
+  "why": "same car stays in the game: FH1 fer_california_09"
+ },
+ "1063": {
+  "id": 1063,
+  "media": "DOD_ChargerDaytona_69",
+  "why": "UDLC's id (same car)"
+ },
+ "1064": {
+  "id": 1064,
+  "media": "CHE_CamaroZ28_79",
+  "why": "FM4 id"
+ },
+ "1065": {
+  "id": 1065,
+  "media": "PON_TransAm_02",
+  "why": "FM4 id"
+ },
+ "1066": {
+  "id": 1066,
+  "media": "FOR_MustangKingCobra_78",
+  "why": "FM4 id"
+ },
+ "1069": {
+  "id": 51069,
+  "media": "CHE_CorvetteZR1_09",
+  "why": "same car stays in the game: FH1 che_corvettezr1_09"
+ },
+ "1070": {
+  "id": 1070,
+  "media": "JAG_XKRS_09",
+  "why": "FM4 id"
+ },
+ "1071": {
+  "id": 51071,
+  "media": "LEX_ISF_09",
+  "why": "same car stays in the game: FH1 lex_isf_09"
+ },
+ "1072": {
+  "id": 1072,
+  "media": "TOY_CelicaSupra_84",
+  "why": "FM4 id"
+ },
+ "1073": {
+  "id": 1073,
+  "media": "POR_16_RSSpyder_08",
+  "why": "FM4 id"
+ },
+ "1076": {
+  "id": 1076,
+  "media": "MAZ_Mazdaspeed3_09",
+  "why": "FM4 id"
+ },
+ "1077": {
+  "id": 1077,
+  "media": "VW_SciroccoGT_09",
+  "why": "FM4 id"
+ },
+ "1078": {
+  "id": 1078,
+  "media": "BMW_135iCoupe_09",
+  "why": "FM4 id"
+ },
+ "1080": {
+  "id": 1080,
+  "media": "ALF_Mito_09",
+  "why": "FM4 id"
+ },
+ "1081": {
+  "id": 51081,
+  "media": "AST_DBS_09",
+  "why": "same car stays in the game: FH1 DLC ast_dbs_09"
+ },
+ "1082": {
+  "id": 1082,
+  "media": "FOR_Fiesta_09",
+  "why": "UDLC's id (same car)"
+ },
+ "1084": {
+  "id": 1084,
+  "media": "ACU_15_ARX01b_08",
+  "why": "FM4 id"
+ },
+ "1085": {
+  "id": 1085,
+  "media": "REN_Twingo_09",
+  "why": "FM4 id"
+ },
+ "1086": {
+  "id": 1086,
+  "media": "FOR_FocusRS_09",
+  "why": "UDLC's id (same car)"
+ },
+ "1089": {
+  "id": 1089,
+  "media": "MER_A200Turbo_09",
+  "why": "UDLC's id (same car)"
+ },
+ "1090": {
+  "id": 51090,
+  "media": "MER_SL65AMG_09",
+  "why": "same car stays in the game: FH1 mer_sl65amg_09"
+ },
+ "1091": {
+  "id": 1091,
+  "media": "HYU_GenesisCoupe_10",
+  "why": "FM4 id"
+ },
+ "1092": {
+  "id": 1092,
+  "media": "SEA_IbizaCupra_09",
+  "why": "FM4 id"
+ },
+ "1093": {
+  "id": 1093,
+  "media": "CHE_Corvette_60",
+  "why": "UDLC's id (same car)"
+ },
+ "1094": {
+  "id": 1094,
+  "media": "VW_TouaregR50_08",
+  "why": "FM4 id"
+ },
+ "1095": {
+  "id": 1095,
+  "media": "SAA_93TurboX_08",
+  "why": "FM4 id"
+ },
+ "1097": {
+  "id": 1097,
+  "media": "POR_2_911GT3Cup_08",
+  "why": "FM4 id"
+ },
+ "1098": {
+  "id": 1098,
+  "media": "MIN_JohnCooperWorks_09",
+  "why": "FM4 id"
+ },
+ "1099": {
+  "id": 1099,
+  "media": "LOT_Evora_09",
+  "why": "FM4 id"
+ },
+ "1100": {
+  "id": 1100,
+  "media": "VOL_C30_09",
+  "why": "FM4 id"
+ },
+ "1101": {
+  "id": 1101,
+  "media": "VAU_CorsaVXR_09",
+  "why": "UDLC's id (same car)"
+ },
+ "1102": {
+  "id": 1102,
+  "media": "CIT_C4VTS_09",
+  "why": "FM4 id"
+ },
+ "1103": {
+  "id": 51103,
+  "media": "NIS_370Z_10",
+  "why": "same car stays in the game: FH1 nis_370z_10, FH1 DLC nis_370z_10"
+ },
+ "1104": {
+  "id": 1104,
+  "media": "NIS_510_70",
+  "why": "FM4 id"
+ },
+ "1105": {
+  "id": 1105,
+  "media": "AST_DB5Vantage_64",
+  "why": "UDLC's id (same car)"
+ },
+ "1106": {
+  "id": 1106,
+  "media": "AST_009_DBR9_08",
+  "why": "FM4 id"
+ },
+ "1107": {
+  "id": 51107,
+  "media": "VW_RabbitGTI_84",
+  "why": "same car stays in the game: FH1 vw_rabbitgti_84"
+ },
+ "1108": {
+  "id": 51108,
+  "media": "FOR_RS200Evolution_87",
+  "why": "same car stays in the game: FH1 for_rs200evolution_87"
+ },
+ "1109": {
+  "id": 1109,
+  "media": "PON_G8GXP_09",
+  "why": "FM4 id"
+ },
+ "1110": {
+  "id": 51110,
+  "media": "MAZ_Miata_94",
+  "why": "same car stays in the game: FH1 maz_miata_94"
+ },
+ "1111": {
+  "id": 1111,
+  "media": "BMW_92_M3GTR_09",
+  "why": "FM4 id"
+ },
+ "1113": {
+  "id": 1113,
+  "media": "MAZ_16_B09_09",
+  "why": "FM4 id"
+ },
+ "1115": {
+  "id": 51115,
+  "media": "FIA_500AbarthSS_10",
+  "why": "same car stays in the game: FH1 fia_500abarthss_10"
+ },
+ "1116": {
+  "id": 1116,
+  "media": "CHE_CamaroSS_10",
+  "why": "FM4 id"
+ },
+ "1117": {
+  "id": 1117,
+  "media": "AUD_R8V10_10",
+  "why": "FM4 id"
+ },
+ "1118": {
+  "id": 1118,
+  "media": "VW_GolfGTI_10",
+  "why": "FM4 id"
+ },
+ "1119": {
+  "id": 1119,
+  "media": "BUG_Veyron_09",
+  "why": "FM4 id"
+ },
+ "1124": {
+  "id": 1124,
+  "media": "FIA_131AbarthStradale_80",
+  "why": "UDLC's id (same car)"
+ },
+ "1125": {
+  "id": 1125,
+  "media": "LAM_Reventon_08",
+  "why": "FM4 id"
+ },
+ "1126": {
+  "id": 1126,
+  "media": "BMW_M5_09",
+  "why": "FM4 id"
+ },
+ "1127": {
+  "id": 1127,
+  "media": "ALF_BreraTi_09",
+  "why": "UDLC's id (same car)"
+ },
+ "1128": {
+  "id": 1128,
+  "media": "NIS_GTRSpecV_10",
+  "why": "FM4 id"
+ },
+ "1130": {
+  "id": 51130,
+  "media": "MCL_MP412C_11",
+  "why": "same car stays in the game: FH1 mcl_mp412c_11"
+ },
+ "1131": {
+  "id": 51131,
+  "media": "FER_F142_10",
+  "why": "same car stays in the game: FH1 fer_f142_10, FH1 DLC fer_f142_10"
+ },
+ "1133": {
+  "id": 1133,
+  "media": "NIS_3_GTR_08",
+  "why": "FM4 id"
+ },
+ "1136": {
+  "id": 1136,
+  "media": "BMW_6_M3GTR_01",
+  "why": "FM4 id"
+ },
+ "1138": {
+  "id": 1138,
+  "media": "DOD_2_ViperCC_08",
+  "why": "FM4 id"
+ },
+ "1139": {
+  "id": 1139,
+  "media": "TOY_6_SC430_08",
+  "why": "FM4 id"
+ },
+ "1140": {
+  "id": 1140,
+  "media": "ACU_66_ARX01b_08",
+  "why": "FM4 id"
+ },
+ "1141": {
+  "id": 1141,
+  "media": "MCL_41_McLarenF1GTR_98",
+  "why": "FM4 id"
+ },
+ "1143": {
+  "id": 1143,
+  "media": "FER_90_F430GT_08",
+  "why": "FM4 id"
+ },
+ "1144": {
+  "id": 1144,
+  "media": "AUD_2_R10_08",
+  "why": "FM4 id"
+ },
+ "1145": {
+  "id": 1145,
+  "media": "DOD_91_ViperGTSR_00",
+  "why": "FM4 id"
+ },
+ "1146": {
+  "id": 1146,
+  "media": "DOD_11_ViperCC_08",
+  "why": "FM4 id"
+ },
+ "1147": {
+  "id": 1147,
+  "media": "NIS_24_GTR_08",
+  "why": "FM4 id"
+ },
+ "1148": {
+  "id": 1148,
+  "media": "TOY_25_SC430_08",
+  "why": "FM4 id"
+ },
+ "1150": {
+  "id": 1150,
+  "media": "ALF_GTA_65",
+  "why": "FM4 id"
+ },
+ "1154": {
+  "id": 1154,
+  "media": "FER_250TestaRossa_57",
+  "why": "UDLC's id (same car)"
+ },
+ "1155": {
+  "id": 1155,
+  "media": "SHE_CobraDaytona_65",
+  "why": "UDLC's id (same car)"
+ },
+ "1156": {
+  "id": 1156,
+  "media": "ACU_66_ARX02a_09",
+  "why": "FM4 id"
+ },
+ "1161": {
+  "id": 1161,
+  "media": "POR_80_GT3RSR_07",
+  "why": "FM4 id"
+ },
+ "1169": {
+  "id": 1169,
+  "media": "AUD_S4_10",
+  "why": "FM4 id"
+ },
+ "1170": {
+  "id": 1170,
+  "media": "CHE_CorvetteGS_10",
+  "why": "FM4 id"
+ },
+ "1171": {
+  "id": 51171,
+  "media": "FER_599XX_10",
+  "why": "same car stays in the game: FH1 fer_599xx_10"
+ },
+ "1172": {
+  "id": 1172,
+  "media": "JAG_XFR_10",
+  "why": "FM4 id"
+ },
+ "1173": {
+  "id": 51173,
+  "media": "LAM_LP6704SV_10",
+  "why": "same car stays in the game: FH1 lam_lp6704sv_10"
+ },
+ "1174": {
+  "id": 1174,
+  "media": "MER_SLRStirlingMoss_10",
+  "why": "FM4 id"
+ },
+ "1175": {
+  "id": 51175,
+  "media": "PAG_ZondaR_10",
+  "why": "same car stays in the game: FH1 pag_zondar_10"
+ },
+ "1176": {
+  "id": 1176,
+  "media": "POR_Panamera_10",
+  "why": "FM4 id"
+ },
+ "1179": {
+  "id": 1179,
+  "media": "HYU_GenesisCoupeRMR_10",
+  "why": "FM4 id"
+ },
+ "1180": {
+  "id": 1180,
+  "media": "HYU_GenesisCoupeForza_10",
+  "why": "FM4 id"
+ },
+ "1181": {
+  "id": 51181,
+  "media": "AST_One77_10",
+  "why": "same car stays in the game: FH1 ast_one77_10"
+ },
+ "1182": {
+  "id": 1182,
+  "media": "AST_007_AMRLola_09",
+  "why": "FM4 id"
+ },
+ "1183": {
+  "id": 1183,
+  "media": "AUD_2_R15TDI_09",
+  "why": "FM4 id"
+ },
+ "1184": {
+  "id": 1184,
+  "media": "AUD_RS6_09",
+  "why": "FM4 id"
+ },
+ "1185": {
+  "id": 1185,
+  "media": "FOR_ShelbyGT500_10",
+  "why": "FM4 id"
+ },
+ "1186": {
+  "id": 1186,
+  "media": "HOL_HSVw427_09",
+  "why": "FM4 id"
+ },
+ "1187": {
+  "id": 51187,
+  "media": "LOT_2Eleven_09",
+  "why": "same car stays in the game: FH1 lot_2eleven_09"
+ },
+ "1188": {
+  "id": 1188,
+  "media": "MAS_GranTurismoMC_10",
+  "why": "FM4 id"
+ },
+ "1189": {
+  "id": 1189,
+  "media": "POR_BoxsterS_10",
+  "why": "FM4 id"
+ },
+ "1190": {
+  "id": 1190,
+  "media": "VAU_InsigniaVXR_10",
+  "why": "FM4 id"
+ },
+ "1191": {
+  "id": 1191,
+  "media": "PEU_9_908_09",
+  "why": "FM4 id"
+ },
+ "1197": {
+  "id": 1197,
+  "media": "SAL_S5SRaptor_10",
+  "why": "UDLC's id (same car)"
+ },
+ "1198": {
+  "id": 1198,
+  "media": "ACU_TSX_10",
+  "why": "FM4 id"
+ },
+ "1199": {
+  "id": 1199,
+  "media": "AST_Rapide_10",
+  "why": "FM4 id"
+ },
+ "1200": {
+  "id": 1200,
+  "media": "AUD_R8LMS_09",
+  "why": "FM4 id"
+ },
+ "1201": {
+  "id": 1201,
+  "media": "HON_CivicTypeRMugen_10",
+  "why": "FM4 id"
+ },
+ "1202": {
+  "id": 51202,
+  "media": "MER_SLSAMG_11",
+  "why": "same car stays in the game: FH1 mer_slsamg_11, FH1 DLC mer_slsamg_11"
+ },
+ "1203": {
+  "id": 1203,
+  "media": "PEU_308RCZ_10",
+  "why": "FM4 id"
+ },
+ "1204": {
+  "id": 1204,
+  "media": "REN_MeganeRS250_10",
+  "why": "UDLC's id (same car)"
+ },
+ "1205": {
+  "id": 1205,
+  "media": "AST_V12Vantage_10",
+  "why": "FM4 id"
+ },
+ "1215": {
+  "id": 51215,
+  "media": "NUL_Car_00",
+  "why": "same car stays in the game: FH1 nul_car_00"
+ },
+ "1216": {
+  "id": 1216,
+  "media": "AUD_RS3_11",
+  "why": "UDLC's id (same car)"
+ },
+ "1217": {
+  "id": 1217,
+  "media": "BMW_M6_10",
+  "why": "FM4 id"
+ },
+ "1218": {
+  "id": 1218,
+  "media": "BMW_Z4_11",
+  "why": "UDLC's id (same car)"
+ },
+ "1219": {
+  "id": 1219,
+  "media": "BUG_EB110SS_92",
+  "why": "UDLC's id (same car)"
+ },
+ "1220": {
+  "id": 51220,
+  "media": "AUD_TTRS_10",
+  "why": "same car stays in the game: FH1 aud_ttrs_10"
+ },
+ "1221": {
+  "id": 1221,
+  "media": "MAZ_Mazdaspeed3_10",
+  "why": "UDLC's id (same car)"
+ },
+ "1222": {
+  "id": 1222,
+  "media": "FOR_40_GTR_09",
+  "why": "FM4 id"
+ },
+ "1223": {
+  "id": 1223,
+  "media": "CIT_DS3_11",
+  "why": "FM4 id"
+ },
+ "1225": {
+  "id": 1225,
+  "media": "MER_CL65AMG_10",
+  "why": "FM4 id"
+ },
+ "1227": {
+  "id": 1227,
+  "media": "SEA_LeonCupraR_10",
+  "why": "FM4 id"
+ },
+ "1228": {
+  "id": 1228,
+  "media": "SUB_LegacyB4GT_10",
+  "why": "FM4 id"
+ },
+ "1229": {
+  "id": 1229,
+  "media": "MAZ_Furai_08",
+  "why": "FM4 id"
+ },
+ "1230": {
+  "id": 1230,
+  "media": "LOT_EvoraType124_10",
+  "why": "FM4 id"
+ },
+ "1231": {
+  "id": 51231,
+  "media": "VW_GolfR_10",
+  "why": "same car stays in the game: FH1 vw_golfr_10, FH1 DLC vw_golfr_10"
+ },
+ "1232": {
+  "id": 1232,
+  "media": "BEN_ContinentalSS_10",
+  "why": "FM4 id"
+ },
+ "1233": {
+  "id": 1233,
+  "media": "MAZ_MX5SL_10",
+  "why": "UDLC's id (same car)"
+ },
+ "1234": {
+  "id": 1234,
+  "media": "POR_911SportClassic_10",
+  "why": "FM4 id"
+ },
+ "1235": {
+  "id": 1235,
+  "media": "JAG_33_XKR_10",
+  "why": "FM4 id"
+ },
+ "1236": {
+  "id": 1236,
+  "media": "MER_E63AMG_10",
+  "why": "FM4 id"
+ },
+ "1237": {
+  "id": 51237,
+  "media": "GUM_ApolloS_10",
+  "why": "same car stays in the game: FH1 gum_apollos_10"
+ },
+ "1238": {
+  "id": 1238,
+  "media": "BMW_X6M_10",
+  "why": "FM4 id"
+ },
+ "1239": {
+  "id": 1239,
+  "media": "MER_SLK55AMG_10",
+  "why": "FM4 id"
+ },
+ "1241": {
+  "id": 51241,
+  "media": "FOR_TaurusSHO_10",
+  "why": "same car stays in the game: FH1 for_taurussho_10"
+ },
+ "1242": {
+  "id": 1242,
+  "media": "BER_Mantide_10",
+  "why": "FM4 id"
+ },
+ "1243": {
+  "id": 1243,
+  "media": "DEV_GTX_10",
+  "why": "FM4 id"
+ },
+ "1244": {
+  "id": 1244,
+  "media": "JOS_JT1_10",
+  "why": "FM4 id"
+ },
+ "1245": {
+  "id": 1245,
+  "media": "MOR_AeroSS_10",
+  "why": "FM4 id"
+ },
+ "1246": {
+  "id": 1246,
+  "media": "MOS_MT900S_10",
+  "why": "FM4 id"
+ },
+ "1247": {
+  "id": 51247,
+  "media": "RAD_SR8LM_10",
+  "why": "same car stays in the game: FH1 rad_sr8lm_10"
+ },
+ "1248": {
+  "id": 1248,
+  "media": "ROS_Q1_10",
+  "why": "FM4 id"
+ },
+ "1249": {
+  "id": 1249,
+  "media": "SPA_CodatroncaTS_10",
+  "why": "FM4 id"
+ },
+ "1250": {
+  "id": 1250,
+  "media": "SPY_C8LM85_10",
+  "why": "FM4 id"
+ },
+ "1251": {
+  "id": 51251,
+  "media": "SSC_UltimateAero_10",
+  "why": "same car stays in the game: FH1 ssc_ultimateaero_10"
+ },
+ "1252": {
+  "id": 1252,
+  "media": "WIE_GTMF5_10",
+  "why": "FM4 id"
+ },
+ "1253": {
+  "id": 51253,
+  "media": "NOB_M600_10",
+  "why": "same car stays in the game: FH1 nob_m600_10"
+ },
+ "1255": {
+  "id": 51255,
+  "media": "CAD_CTSVCoupe_11",
+  "why": "same car stays in the game: FH1 cad_ctsvcoupe_11"
+ },
+ "1256": {
+  "id": 1256,
+  "media": "CHR_JeepGCSRT8_09",
+  "why": "FM4 id"
+ },
+ "1257": {
+  "id": 1257,
+  "media": "FIA_PuntoEvoSport_10",
+  "why": "UDLC's id (same car)"
+ },
+ "1258": {
+  "id": 1258,
+  "media": "FOR_FusionSport_10",
+  "why": "FM4 id"
+ },
+ "1259": {
+  "id": 1259,
+  "media": "KIA_ForteKoup_10",
+  "why": "FM4 id"
+ },
+ "1260": {
+  "id": 51260,
+  "media": "LEX_LFA_10",
+  "why": "same car stays in the game: FH1 lex_lfa_10"
+ },
+ "1261": {
+  "id": 1261,
+  "media": "MAZ_2_11",
+  "why": "FM4 id"
+ },
+ "1262": {
+  "id": 1262,
+  "media": "MER_C63AMG_10",
+  "why": "FM4 id"
+ },
+ "1263": {
+  "id": 1263,
+  "media": "MIT_ColtRalliart_10",
+  "why": "FM4 id"
+ },
+ "1264": {
+  "id": 1264,
+  "media": "REN_Clio200Cup_10",
+  "why": "FM4 id"
+ },
+ "1267": {
+  "id": 51267,
+  "media": "AMC_JavelinAMX_71",
+  "why": "same car stays in the game: FH1 DLC amc_javelinamx_71"
+ },
+ "1268": {
+  "id": 1268,
+  "media": "BMW_MCoupe_02",
+  "why": "FM4 id"
+ },
+ "1269": {
+  "id": 51269,
+  "media": "BMW_2002Turbo_73",
+  "why": "same car stays in the game: FH1 bmw_2002turbo_73"
+ },
+ "1270": {
+  "id": 1270,
+  "media": "DEL_DMC12_82",
+  "why": "FM4 id"
+ },
+ "1271": {
+  "id": 51271,
+  "media": "FER_250GT_60",
+  "why": "same car stays in the game: FH1 fer_250gt_60"
+ },
+ "1272": {
+  "id": 51272,
+  "media": "FOR_EscortRSCosworth_92",
+  "why": "same car stays in the game: FH1 DLC for_escortrscosworth_92"
+ },
+ "1273": {
+  "id": 1273,
+  "media": "HON_CivicTypeR_97",
+  "why": "UDLC's id (same car)"
+ },
+ "1275": {
+  "id": 1275,
+  "media": "KOE_CCX_06",
+  "why": "FM4 id"
+ },
+ "1276": {
+  "id": 51276,
+  "media": "PON_FirebirdTransAm_77",
+  "why": "same car stays in the game: FH1 pon_firebirdtransam_77"
+ },
+ "1277": {
+  "id": 1277,
+  "media": "CHR_Cuda426_71",
+  "why": "UDLC's id (same car)"
+ },
+ "1278": {
+  "id": 1278,
+  "media": "FOR_XBFalconGT_73",
+  "why": "FM4 id"
+ },
+ "1279": {
+  "id": 1279,
+  "media": "DET_Pantera_71",
+  "why": "FM4 id"
+ },
+ "1280": {
+  "id": 1280,
+  "media": "MRC_CougarEliminator_70",
+  "why": "FM4 id"
+ },
+ "1281": {
+  "id": 1281,
+  "media": "POR_550ASpyder_56",
+  "why": "FM4 id"
+ },
+ "1282": {
+  "id": 51282,
+  "media": "NIS_240SX_94",
+  "why": "same car stays in the game: FH1 DLC nis_240sx_94"
+ },
+ "1283": {
+  "id": 1283,
+  "media": "FOR_Thunderbird_57",
+  "why": "FM4 id"
+ },
+ "1285": {
+  "id": 1285,
+  "media": "PON_GTO_65",
+  "why": "FM4 id"
+ },
+ "1289": {
+  "id": 1289,
+  "media": "ACU_66_JHARX02a_09",
+  "why": "FM4 id"
+ },
+ "1290": {
+  "id": 1290,
+  "media": "BMW_M635CSi_84",
+  "why": "FM4 id"
+ },
+ "1291": {
+  "id": 1291,
+  "media": "CHE_ElCaminoSS_70",
+  "why": "FM4 id"
+ },
+ "1292": {
+  "id": 1292,
+  "media": "DOD_ShelbyOmniGLHS_86",
+  "why": "FM4 id"
+ },
+ "1293": {
+  "id": 51293,
+  "media": "FOR_RS500_87",
+  "why": "same car stays in the game: FH1 for_rs500_87"
+ },
+ "1294": {
+  "id": 1294,
+  "media": "GMC_Syclone_92",
+  "why": "FM4 id"
+ },
+ "1295": {
+  "id": 51295,
+  "media": "LAN_037Stradale_82",
+  "why": "same car stays in the game: FH1 DLC lan_037stradale_82"
+ },
+ "1296": {
+  "id": 1296,
+  "media": "MER_190E_90",
+  "why": "UDLC's id (same car)"
+ },
+ "1297": {
+  "id": 1297,
+  "media": "MIT_Starion_88",
+  "why": "FM4 id"
+ },
+ "1298": {
+  "id": 1298,
+  "media": "SAA_99Turbo_78",
+  "why": "FM4 id"
+ },
+ "1299": {
+  "id": 1299,
+  "media": "VOL_242Turbo_83",
+  "why": "FM4 id"
+ },
+ "1300": {
+  "id": 51300,
+  "media": "CHE_ImpalaSS_64",
+  "why": "same car stays in the game: FH1 che_impalass_64"
+ },
+ "1301": {
+  "id": 1301,
+  "media": "JAG_DType_56",
+  "why": "UDLC's id (same car)"
+ },
+ "1302": {
+  "id": 1302,
+  "media": "FOR_EscortRS1800_77",
+  "why": "UDLC's id (same car)"
+ },
+ "1304": {
+  "id": 51304,
+  "media": "MAS_GranTurismoS_10",
+  "why": "same car stays in the game: FH1 mas_granturismos_10"
+ },
+ "1305": {
+  "id": 1305,
+  "media": "CHE_CobaltSS_10",
+  "why": "FM4 id"
+ },
+ "1306": {
+  "id": 1306,
+  "media": "DOD_SRT4ACR_05",
+  "why": "FM4 id"
+ },
+ "1307": {
+  "id": 1307,
+  "media": "PON_SolsticeGXP_09",
+  "why": "FM4 id"
+ },
+ "1308": {
+  "id": 1308,
+  "media": "PON_GTO_06",
+  "why": "FM4 id"
+ },
+ "1309": {
+  "id": 51309,
+  "media": "PON_GTOJudge_69",
+  "why": "same car stays in the game: FH1 pon_gtojudge_69"
+ },
+ "1313": {
+  "id": 1313,
+  "media": "TES_RoadsterS_11",
+  "why": "FM4 id"
+ },
+ "1314": {
+  "id": 51314,
+  "media": "MCL_F1_93",
+  "why": "same car stays in the game: FH1 DLC mcl_f1_93"
+ },
+ "1316": {
+  "id": 1316,
+  "media": "BMW_Z4GT3_10",
+  "why": "FM4 id"
+ },
+ "1317": {
+  "id": 1317,
+  "media": "CHE_55_FLM09_10",
+  "why": "FM4 id"
+ },
+ "1318": {
+  "id": 1318,
+  "media": "FER_365GTB4_68",
+  "why": "FM4 id"
+ },
+ "1319": {
+  "id": 1319,
+  "media": "FER_599GTO_11",
+  "why": "FM4 id"
+ },
+ "1320": {
+  "id": 1320,
+  "media": "FOR_MustangMach1_71",
+  "why": "FM4 id"
+ },
+ "1322": {
+  "id": 51322,
+  "media": "LAM_GallardoLP570_11",
+  "why": "same car stays in the game: FH1 lam_gallardolp570_11"
+ },
+ "1323": {
+  "id": 51323,
+  "media": "SUB_WRXSTi_11",
+  "why": "same car stays in the game: FH1 sub_wrxsti_11"
+ },
+ "1325": {
+  "id": 1325,
+  "media": "ALF_Giulietta_11",
+  "why": "UDLC's id (same car)"
+ },
+ "1326": {
+  "id": 1326,
+  "media": "AST_V8Vantage_77",
+  "why": "FM4 id"
+ },
+ "1327": {
+  "id": 1327,
+  "media": "BMW_Z8_00",
+  "why": "FM4 id"
+ },
+ "1328": {
+  "id": 51328,
+  "media": "BUG_VeyronSS_11",
+  "why": "same car stays in the game: FH1 bug_veyronss_11"
+ },
+ "1329": {
+  "id": 1329,
+  "media": "BUI_GSX_70",
+  "why": "FM4 id"
+ },
+ "1330": {
+  "id": 1330,
+  "media": "CHE_CamaroZ28_70",
+  "why": "UDLC's id (same car)"
+ },
+ "1331": {
+  "id": 1331,
+  "media": "CHR_GTX_71",
+  "why": "FM4 id"
+ },
+ "1332": {
+  "id": 1332,
+  "media": "DOD_Dart_68",
+  "why": "UDLC's id (same car)"
+ },
+ "1333": {
+  "id": 1333,
+  "media": "FOR_Fairlane_64",
+  "why": "FM4 id"
+ },
+ "1334": {
+  "id": 1334,
+  "media": "LOT_EspritTurbo_80",
+  "why": "FM4 id"
+ },
+ "1335": {
+  "id": 1335,
+  "media": "MAZ_55_787B_91",
+  "why": "FM4 id"
+ },
+ "1336": {
+  "id": 1336,
+  "media": "OLD_442_69",
+  "why": "UDLC's id (same car)"
+ },
+ "1337": {
+  "id": 1337,
+  "media": "PON_FirebirdTransAm_69",
+  "why": "FM4 id"
+ },
+ "1338": {
+  "id": 1338,
+  "media": "PON_Firebird_68",
+  "why": "FM4 id"
+ },
+ "1339": {
+  "id": 1339,
+  "media": "HON_CRZ_11",
+  "why": "FM4 id"
+ },
+ "1340": {
+  "id": 51340,
+  "media": "TOY_Prius_11",
+  "why": "same car stays in the game: FH1 toy_prius_11"
+ },
+ "1342": {
+  "id": 1342,
+  "media": "BMW_79_M3GT2_10",
+  "why": "FM4 id"
+ },
+ "1345": {
+  "id": 1345,
+  "media": "HUM_H1Alpha_06",
+  "why": "UDLC's id (same car)"
+ },
+ "1346": {
+  "id": 1346,
+  "media": "BUN_Warthog_10",
+  "why": "FM4 id"
+ },
+ "1347": {
+  "id": 1347,
+  "media": "VW_PoloGTI_11",
+  "why": "FM4 id"
+ },
+ "1348": {
+  "id": 1348,
+  "media": "PEU_308GTI_11",
+  "why": "FM4 id"
+ },
+ "1349": {
+  "id": 1349,
+  "media": "MIN_Clubman_11",
+  "why": "FM4 id"
+ },
+ "1350": {
+  "id": 1350,
+  "media": "BMW_X5M_11",
+  "why": "UDLC's id (same car)"
+ },
+ "1351": {
+  "id": 1351,
+  "media": "LEX_SC300_97",
+  "why": "FM4 id"
+ },
+ "1352": {
+  "id": 1352,
+  "media": "DOD_SuperBee_70",
+  "why": "FM4 id"
+ },
+ "1353": {
+  "id": 1353,
+  "media": "SHE_GT500428CJ_69",
+  "why": "FM4 id"
+ },
+ "1354": {
+  "id": 1354,
+  "media": "CHE_NovaSS_66",
+  "why": "FM4 id"
+ },
+ "1355": {
+  "id": 1355,
+  "media": "FOR_Mustang_65",
+  "why": "FM4 id"
+ },
+ "1356": {
+  "id": 1356,
+  "media": "CHE_Spark_11",
+  "why": "FM4 id"
+ },
+ "1357": {
+  "id": 1357,
+  "media": "CIT_C1_11",
+  "why": "FM4 id"
+ },
+ "1358": {
+  "id": 1358,
+  "media": "FOR_Ka_11",
+  "why": "UDLC's id (same car)"
+ },
+ "1359": {
+  "id": 1359,
+  "media": "NIS_Micra_11",
+  "why": "FM4 id"
+ },
+ "1360": {
+  "id": 1360,
+  "media": "PEU_107_11",
+  "why": "FM4 id"
+ },
+ "1361": {
+  "id": 1361,
+  "media": "TOY_Aygo_11",
+  "why": "FM4 id"
+ },
+ "1362": {
+  "id": 1362,
+  "media": "VAU_Agila_11",
+  "why": "FM4 id"
+ },
+ "1363": {
+  "id": 1363,
+  "media": "VW_Fox_11",
+  "why": "UDLC's id (same car)"
+ },
+ "1364": {
+  "id": 1364,
+  "media": "KIA_Ceed_11",
+  "why": "FM4 id"
+ },
+ "1365": {
+  "id": 51365,
+  "media": "NIS_Leaf_11",
+  "why": "same car stays in the game: FH1 nis_leaf_11"
+ },
+ "1366": {
+  "id": 1366,
+  "media": "LEX_CT200h_11",
+  "why": "FM4 id"
+ },
+ "1367": {
+  "id": 1367,
+  "media": "BMW_M5E39_03",
+  "why": "FM4 id"
+ },
+ "1368": {
+  "id": 1368,
+  "media": "BMW_M5E28_88",
+  "why": "UDLC's id (same car)"
+ },
+ "1369": {
+  "id": 51369,
+  "media": "PAG_ZondaCinque_09",
+  "why": "same car stays in the game: FH1 DLC pag_zondacinque_09"
+ },
+ "1370": {
+  "id": 1370,
+  "media": "AUD_RS2_95",
+  "why": "FM4 id"
+ },
+ "1371": {
+  "id": 1371,
+  "media": "HYU_ix20_11",
+  "why": "FM4 id"
+ },
+ "1372": {
+  "id": 1372,
+  "media": "BEN_8Litre_31",
+  "why": "FM4 id"
+ },
+ "1373": {
+  "id": 1373,
+  "media": "CHE_Volt_11",
+  "why": "FM4 id"
+ },
+ "1374": {
+  "id": 1374,
+  "media": "SUZ_SX4_11",
+  "why": "FM4 id"
+ },
+ "1375": {
+  "id": 1375,
+  "media": "VOL_S60_11",
+  "why": "FM4 id"
+ },
+ "1376": {
+  "id": 1376,
+  "media": "LOT_Elise_99",
+  "why": "FM4 id"
+ },
+ "1377": {
+  "id": 1377,
+  "media": "ALF_Spider_86",
+  "why": "FM4 id"
+ },
+ "1378": {
+  "id": 1378,
+  "media": "MER_300SEL_72",
+  "why": "FM4 id"
+ },
+ "1379": {
+  "id": 1379,
+  "media": "CHE_ImpalaSS_96",
+  "why": "FM4 id"
+ },
+ "1380": {
+  "id": 1380,
+  "media": "VW_SciroccoS_81",
+  "why": "UDLC's id (same car)"
+ },
+ "1381": {
+  "id": 1381,
+  "media": "MIT_GalantVR4_92",
+  "why": "FM4 id"
+ },
+ "1382": {
+  "id": 1382,
+  "media": "SUB_LegacyRS_90",
+  "why": "UDLC's id (same car)"
+ },
+ "1383": {
+  "id": 1383,
+  "media": "VW_GTIVR6_98",
+  "why": "FM4 id"
+ },
+ "1385": {
+  "id": 51385,
+  "media": "BMW_1M_11",
+  "why": "same car stays in the game: FH1 bmw_1m_11"
+ },
+ "1386": {
+  "id": 1386,
+  "media": "AST_DBR1_58",
+  "why": "UDLC's id (same car)"
+ },
+ "1387": {
+  "id": 1387,
+  "media": "VOL_850_97",
+  "why": "FM4 id"
+ },
+ "1388": {
+  "id": 51388,
+  "media": "BMW_M5_12",
+  "why": "same car stays in the game: FH1 bmw_m5_12"
+ },
+ "1389": {
+  "id": 51389,
+  "media": "FER_F151_11",
+  "why": "same car stays in the game: FH1 fer_f151_11"
+ },
+ "1390": {
+  "id": 1390,
+  "media": "FER_458Challenge_11",
+  "why": "FM4 id"
+ },
+ "1391": {
+  "id": 1391,
+  "media": "SUZ_Liana_02",
+  "why": "FM4 id"
+ },
+ "1392": {
+  "id": 51392,
+  "media": "LAM_SestoElemento_11",
+  "why": "same car stays in the game: FH1 lam_sestoelemento_11, FH1 DLC lam_sestoelemento_11"
+ },
+ "1393": {
+  "id": 1393,
+  "media": "ALF_155_92",
+  "why": "FM4 id"
+ },
+ "1394": {
+  "id": 1394,
+  "media": "GMC_Typhoon_93",
+  "why": "FM4 id"
+ },
+ "1395": {
+  "id": 1395,
+  "media": "TOY_MR2SC_89",
+  "why": "FM4 id"
+ },
+ "1396": {
+  "id": 1396,
+  "media": "HOL_HSVGTS_11",
+  "why": "FM4 id"
+ },
+ "1397": {
+  "id": 51397,
+  "media": "KOE_Agera_11",
+  "why": "same car stays in the game: FH1 koe_agera_11, FH1 DLC koe_agera_11"
+ },
+ "1398": {
+  "id": 51398,
+  "media": "LAM_LP7004_12",
+  "why": "same car stays in the game: FH1 lam_lp7004_12"
+ },
+ "1399": {
+  "id": 51399,
+  "media": "FOR_FocusST_12",
+  "why": "same car stays in the game: FH1 for_focusst_12"
+ },
+ "1400": {
+  "id": 1400,
+  "media": "AUD_14_R10_10",
+  "why": "FM4 id"
+ },
+ "1401": {
+  "id": 1401,
+  "media": "FER_89_F430GT_10",
+  "why": "FM4 id"
+ },
+ "1402": {
+  "id": 1402,
+  "media": "FER_83_F430GT_10",
+  "why": "FM4 id"
+ },
+ "1403": {
+  "id": 1403,
+  "media": "MAZ_16_B09_10",
+  "why": "FM4 id"
+ },
+ "1404": {
+  "id": 1404,
+  "media": "CHE_89_FLM09_10",
+  "why": "FM4 id"
+ },
+ "1405": {
+  "id": 1405,
+  "media": "CHE_99_FLM09_10",
+  "why": "FM4 id"
+ },
+ "1406": {
+  "id": 1406,
+  "media": "LEX_1_SC430_10",
+  "why": "FM4 id"
+ },
+ "1407": {
+  "id": 1407,
+  "media": "NIS_12_GTR_10",
+  "why": "FM4 id"
+ },
+ "1408": {
+  "id": 1408,
+  "media": "HOL_1_CommodoreVE_11",
+  "why": "FM4 id"
+ },
+ "1409": {
+  "id": 1409,
+  "media": "HOL_11_CommodoreVE_11",
+  "why": "FM4 id"
+ },
+ "1410": {
+  "id": 1410,
+  "media": "FOR_19_FGFalcon_11",
+  "why": "FM4 id"
+ },
+ "1411": {
+  "id": 1411,
+  "media": "HOL_33_CommodoreVE_11",
+  "why": "FM4 id"
+ },
+ "1412": {
+  "id": 1412,
+  "media": "FOR_5_FGFalcon_11",
+  "why": "FM4 id"
+ },
+ "1414": {
+  "id": 1414,
+  "media": "HOL_88_CommodoreVE_11",
+  "why": "FM4 id"
+ },
+ "1415": {
+  "id": 1415,
+  "media": "FOR_9_FGFalcon_11",
+  "why": "FM4 id"
+ },
+ "1416": {
+  "id": 51416,
+  "media": "AST_Virage_12",
+  "why": "same car stays in the game: FH1 ast_virage_12, FH1 DLC ast_virage_12"
+ },
+ "1417": {
+  "id": 1417,
+  "media": "AUD_RS5_11",
+  "why": "UDLC's id (same car)"
+ },
+ "1418": {
+  "id": 1418,
+  "media": "BMW_M5_95",
+  "why": "FM4 id"
+ },
+ "1419": {
+  "id": 51419,
+  "media": "CHE_CamaroZL1_12",
+  "why": "same car stays in the game: FH1 che_camarozl1_12"
+ },
+ "1420": {
+  "id": 1420,
+  "media": "CHE_Chevelle396_67",
+  "why": "FM4 id"
+ },
+ "1421": {
+  "id": 1421,
+  "media": "CIT_DS4_11",
+  "why": "FM4 id"
+ },
+ "1422": {
+  "id": 51422,
+  "media": "DOD_ChargerSRT8_12",
+  "why": "same car stays in the game: FH1 dod_chargersrt8_12"
+ },
+ "1423": {
+  "id": 1423,
+  "media": "HON_CivicSi_12",
+  "why": "FM4 id"
+ },
+ "1424": {
+  "id": 1424,
+  "media": "HYU_Veloster_12",
+  "why": "UDLC's id (same car)"
+ },
+ "1426": {
+  "id": 1426,
+  "media": "MAZ_RX8R3_11",
+  "why": "UDLC's id (same car)"
+ },
+ "1427": {
+  "id": 51427,
+  "media": "PAG_Huayra_12",
+  "why": "same car stays in the game: FH1 pag_huayra_12, FH1 DLC pag_huayra_12"
+ },
+ "1428": {
+  "id": 51428,
+  "media": "VW_SciroccoR_11",
+  "why": "same car stays in the game: FH1 vw_sciroccor_11"
+ },
+ "1429": {
+  "id": 1429,
+  "media": "CHE_NovaSS_69",
+  "why": "FM4 id"
+ },
+ "1432": {
+  "id": 51432,
+  "media": "RUF_RGT8_11",
+  "why": "same car stays in the game: FH1 ruf_rgt8_11"
+ },
+ "1433": {
+  "id": 1433,
+  "media": "RUF_Rt12S_11",
+  "why": "UDLC's id (same car)"
+ },
+ "1434": {
+  "id": 51434,
+  "media": "RUF_Rt12R_11",
+  "why": "same car stays in the game: FH1 ruf_rt12r_11, FH1 DLC ruf_rt12r_11"
+ },
+ "1435": {
+  "id": 1435,
+  "media": "VW_Beetle_66",
+  "why": "UDLC's id (same car)"
+ },
+ "1436": {
+  "id": 1436,
+  "media": "AUD_2_R15_11",
+  "why": "FM4 id"
+ },
+ "1437": {
+  "id": 1437,
+  "media": "LAM_008_Gallardo_11",
+  "why": "FM4 id"
+ },
+ "1438": {
+  "id": 1438,
+  "media": "CHE_4_CorvetteZR1_11",
+  "why": "FM4 id"
+ },
+ "1439": {
+  "id": 1439,
+  "media": "HON_33_Lola_11",
+  "why": "FM4 id"
+ },
+ "1440": {
+  "id": 1440,
+  "media": "FER_62_F458_11",
+  "why": "FM4 id"
+ },
+ "1441": {
+  "id": 1441,
+  "media": "PAN_050_Abruzzi_11",
+  "why": "FM4 id"
+ },
+ "1442": {
+  "id": 1442,
+  "media": "FIA_Coupe_00",
+  "why": "FM4 id"
+ },
+ "1443": {
+  "id": 1443,
+  "media": "DOD_Coronet_67",
+  "why": "FM4 id"
+ },
+ "1444": {
+  "id": 1444,
+  "media": "AST_6_AMRLola_11",
+  "why": "FM4 id"
+ },
+ "1445": {
+  "id": 1445,
+  "media": "PEU_10_908_11",
+  "why": "FM4 id"
+ },
+ "1447": {
+  "id": 1447,
+  "media": "FOR_17_FGFalcon_11",
+  "why": "FM4 id"
+ },
+ "1448": {
+  "id": 1448,
+  "media": "SMA_ForTwo_12",
+  "why": "FM4 id"
+ },
+ "1449": {
+  "id": 1449,
+  "media": "FOR_4_FGFalcon_11",
+  "why": "FM4 id"
+ },
+ "1450": {
+  "id": 1450,
+  "media": "HOL_8_CommodoreVE_11",
+  "why": "FM4 id"
+ },
+ "1451": {
+  "id": 51451,
+  "media": "ASC_KZ1R_12",
+  "why": "same car stays in the game: FH1 asc_kz1r_12"
+ },
+ "1452": {
+  "id": 1452,
+  "media": "AST_009_AMROne_11",
+  "why": "FM4 id"
+ },
+ "1455": {
+  "id": 51455,
+  "media": "ULT_GTR_12",
+  "why": "same car stays in the game: FH1 ult_gtr_12"
+ },
+ "1456": {
+  "id": 1456,
+  "media": "AUD_3_R18TDI_11",
+  "why": "FM4 id"
+ },
+ "1458": {
+  "id": 1458,
+  "media": "SUZ_1_SX4_11",
+  "why": "FM4 id"
+ },
+ "1459": {
+  "id": 51459,
+  "media": "CHE_BelAir_57",
+  "why": "same car stays in the game: FH1 DLC che_belair_57"
+ },
+ "1460": {
+  "id": 51460,
+  "media": "FOR_SVTRaptor_12",
+  "why": "same car stays in the game: FH1 for_svtraptor_12"
+ },
+ "1461": {
+  "id": 1461,
+  "media": "ALF_Montreal_70",
+  "why": "FM4 id"
+ },
+ "1462": {
+  "id": 1462,
+  "media": "MAS_300S_57",
+  "why": "FM4 id"
+ },
+ "1463": {
+  "id": 1463,
+  "media": "AMC_Pacer_77",
+  "why": "FM4 id"
+ },
+ "1464": {
+  "id": 1464,
+  "media": "FOR_Pinto_71",
+  "why": "FM4 id"
+ },
+ "1465": {
+  "id": 1465,
+  "media": "FER_2_312PB_72",
+  "why": "FM4 id"
+ },
+ "1466": {
+  "id": 1466,
+  "media": "MER_1_CClass_11",
+  "why": "FM4 id"
+ },
+ "1467": {
+  "id": 1467,
+  "media": "AUD_2_A4_11",
+  "why": "FM4 id"
+ },
+ "1468": {
+  "id": 1468,
+  "media": "AUD_3_A4_11",
+  "why": "FM4 id"
+ },
+ "1469": {
+  "id": 1469,
+  "media": "AUD_4_A4_11",
+  "why": "FM4 id"
+ },
+ "1470": {
+  "id": 1470,
+  "media": "AUD_5_A4_11",
+  "why": "FM4 id"
+ },
+ "1471": {
+  "id": 1471,
+  "media": "AUD_6_A4_11",
+  "why": "FM4 id"
+ },
+ "1472": {
+  "id": 1472,
+  "media": "FOR_1_Fusion_11",
+  "why": "FM4 id"
+ },
+ "1473": {
+  "id": 1473,
+  "media": "CHE_2_MonteCarloSS_11",
+  "why": "FM4 id"
+ },
+ "1474": {
+  "id": 1474,
+  "media": "CHR_300_12",
+  "why": "FM4 id"
+ },
+ "1475": {
+  "id": 1475,
+  "media": "AST_Cygnet_11",
+  "why": "FM4 id"
+ },
+ "1476": {
+  "id": 1476,
+  "media": "CHE_Corvair_69",
+  "why": "FM4 id"
+ },
+ "1477": {
+  "id": 51477,
+  "media": "FOR_TransitSSV_11",
+  "why": "same car stays in the game: FH1 DLC for_transitssv_11"
+ },
+ "1478": {
+  "id": 1478,
+  "media": "AUD_2_SportQuattro_86",
+  "why": "FM4 id"
+ },
+ "1479": {
+  "id": 1479,
+  "media": "PON_FieroGT_88",
+  "why": "FM4 id"
+ },
+ "1480": {
+  "id": 1480,
+  "media": "MAZ_RX7_85",
+  "why": "FM4 id"
+ },
+ "1481": {
+  "id": 1481,
+  "media": "AH_3000_65",
+  "why": "FM4 id"
+ },
+ "1482": {
+  "id": 1482,
+  "media": "AMC_Gremlin_73",
+  "why": "FM4 id"
+ },
+ "1483": {
+  "id": 51483,
+  "media": "AST_V12Zagato_12",
+  "why": "same car stays in the game: FH1 ast_v12zagato_12"
+ },
+ "1484": {
+  "id": 1484,
+  "media": "FOR_CountrySquire_66",
+  "why": "FM4 id"
+ },
+ "1485": {
+  "id": 1485,
+  "media": "JAG_XK120_54",
+  "why": "UDLC's id (same car)"
+ },
+ "1486": {
+  "id": 1486,
+  "media": "LOT_Cortina_66",
+  "why": "FM4 id"
+ },
+ "1487": {
+  "id": 1487,
+  "media": "MG_MGA_58",
+  "why": "FM4 id"
+ },
+ "1489": {
+  "id": 1489,
+  "media": "TRI_TR3_62",
+  "why": "FM4 id"
+ },
+ "1492": {
+  "id": 1492,
+  "media": "BEN_PMContinental_11",
+  "why": "FM4 id"
+ },
+ "1493": {
+  "id": 1493,
+  "media": "BMW_850CSi_96",
+  "why": "FM4 id"
+ },
+ "1495": {
+  "id": 1495,
+  "media": "DOD_RampageChallenger_11",
+  "why": "FM4 id"
+ },
+ "1496": {
+  "id": 51496,
+  "media": "JAG_XKRS_12",
+  "why": "same car stays in the game: FH1 jag_xkrs_12"
+ },
+ "1497": {
+  "id": 1497,
+  "media": "MAS_Quattroporte_12",
+  "why": "FM4 id"
+ },
+ "1498": {
+  "id": 1498,
+  "media": "MCL_59_MP412C_11",
+  "why": "FM4 id"
+ },
+ "1499": {
+  "id": 1499,
+  "media": "MER_35_SLSAMG_11",
+  "why": "FM4 id"
+ },
+ "1500": {
+  "id": 51500,
+  "media": "MER_C63AMG_12",
+  "why": "same car stays in the game: FH1 mer_c63amg_12"
+ },
+ "1501": {
+  "id": 1501,
+  "media": "SCI_tC_12",
+  "why": "FM4 id"
+ },
+ "1502": {
+  "id": 1502,
+  "media": "BMW_M1Design_81",
+  "why": "FM4 id"
+ },
+ "1503": {
+  "id": 1503,
+  "media": "BMW_M5Design_12",
+  "why": "FM4 id"
+ },
+ "1504": {
+  "id": 1504,
+  "media": "BMW_M3Design_08",
+  "why": "FM4 id"
+ },
+ "1505": {
+  "id": 1505,
+  "media": "BMW_M6Design_10",
+  "why": "FM4 id"
+ },
+ "1506": {
+  "id": 1506,
+  "media": "BMW_Z4Design_08",
+  "why": "FM4 id"
+ },
+ "1507": {
+  "id": 1507,
+  "media": "ALF_GTV6_86",
+  "why": "FM4 id"
+ },
+ "1508": {
+  "id": 1508,
+  "media": "BMW_507_59",
+  "why": "FM4 id"
+ },
+ "1509": {
+  "id": 1509,
+  "media": "CAD_Eldorado_59",
+  "why": "FM4 id"
+ },
+ "1510": {
+  "id": 51510,
+  "media": "FOR_Mustang_95",
+  "why": "same car stays in the game: FH1 DLC for_mustang_95"
+ },
+ "1512": {
+  "id": 1512,
+  "media": "HUD_Hornet_52",
+  "why": "FM4 id"
+ },
+ "1513": {
+  "id": 1513,
+  "media": "MAS_Ghibli_97",
+  "why": "FM4 id"
+ },
+ "1515": {
+  "id": 51515,
+  "media": "RUF_CTR2_95",
+  "why": "same car stays in the game: FH1 DLC ruf_ctr2_95"
+ },
+ "1516": {
+  "id": 51516,
+  "media": "RUF_Yellowbird_87",
+  "why": "same car stays in the game: FH1 ruf_yellowbird_87"
+ },
+ "1517": {
+  "id": 51517,
+  "media": "TOY_CelicaST185_90",
+  "why": "same car stays in the game: FH1 DLC toy_celicast185_90"
+ },
+ "1519": {
+  "id": 51519,
+  "media": "AST_VantageV600_98",
+  "why": "id used by FH1 eae_speedster_12"
+ },
+ "1522": {
+  "id": 51522,
+  "media": "JEE_Wrangler_12",
+  "why": "id used by FH1 min_coopers_11"
+ },
+ "1525": {
+  "id": 51525,
+  "media": "MER_SLK55AMG_12",
+  "why": "UDLC's id (same car)"
+ },
+ "1527": {
+  "id": 51527,
+  "media": "SPY_Aileron_12",
+  "why": "id used by FH1 che_corvettegsc_10"
+ },
+ "1528": {
+  "id": 51528,
+  "media": "HYU_VelosterRMR_11",
+  "why": "id used by FH1 ben_continentalgt_11"
+ },
+ "1530": {
+  "id": 51530,
+  "media": "FOR_Coupe_40",
+  "why": "id used by FH1 toy_rav4sport_04"
+ },
+ "1531": {
+  "id": 51531,
+  "media": "GMC_Vandura_83",
+  "why": "id used by FH1 aud_a4avant_04"
+ },
+ "1532": {
+  "id": 51532,
+  "media": "HEN_VenomGT_12",
+  "why": "id used by FH1 toy_camry_07"
+ },
+ "1535": {
+  "id": 51535,
+  "media": "LEX_GS350_13",
+  "why": "UDLC's id (same car)"
+ },
+ "1538": {
+  "id": 51538,
+  "media": "WIE_GTMF5_11",
+  "why": "id used by FH1 lam_reventonroadster_09"
+ },
+ "1539": {
+  "id": 51539,
+  "media": "POR_911GT2_12",
+  "why": "id used by FH1 mas_mc12corsa_08"
+ },
+ "1541": {
+  "id": 51541,
+  "media": "POR_CaymanR_12",
+  "why": "id used by FH1 for_explorer_10"
+ },
+ "1542": {
+  "id": 51542,
+  "media": "POR_Cayenne_12",
+  "why": "id used by FH1 for_f350superduty_08"
+ },
+ "1544": {
+  "id": 51544,
+  "media": "POR_17_911GT3RSR_11",
+  "why": "id used by FH1 vip_viper_13"
+ },
+ "1546": {
+  "id": 51546,
+  "media": "POR_23_911GT3Cup_11",
+  "why": "id used by FH1 toy_corolladx_95"
+ },
+ "1547": {
+  "id": 51547,
+  "media": "POR_54_911GT3Cup_11",
+  "why": "id used by FH1 hyu_genesiscoupe_13"
+ },
+ "1548": {
+  "id": 51548,
+  "media": "SCI_FRS_13",
+  "why": "same car stays in the game: FH1 sci_frs_13"
+ },
+ "1549": {
+  "id": 51549,
+  "media": "ALF_33Stradale_68",
+  "why": "UDLC's id (same car)"
+ },
+ "1550": {
+  "id": 51550,
+  "media": "AST_DB4GT_60",
+  "why": "id used by FH1 dod_durango_99"
+ },
+ "1558": {
+  "id": 51558,
+  "media": "LOT_Eleven_56",
+  "why": "UDLC's id (same car)"
+ },
+ "1559": {
+  "id": 51559,
+  "media": "MER_300SLR_55",
+  "why": "id used by FH1 inf_iplgcoupe_12"
+ },
+ "1560": {
+  "id": 51560,
+  "media": "MER_63_SauberC9_89",
+  "why": "id used by FH1 gmc_yukonxl_01"
+ },
+ "1561": {
+  "id": 51561,
+  "media": "VW_KarmannGhia_67",
+  "why": "id used by FH1 vol_xc70_12"
+ },
+ "1562": {
+  "id": 51562,
+  "media": "VIP_Viper_13",
+  "why": "id used by FH1 ken_t440_12"
+ },
+ "1563": {
+  "id": 51563,
+  "media": "POR_045_GT3RSR_11",
+  "why": "id used by FH1 bmw_m6_13"
+ },
+ "1564": {
+  "id": 51564,
+  "media": "CHE_Corvette_53",
+  "why": "id used by FH1 hen_venomgt_12"
+ },
+ "1566": {
+  "id": 51566,
+  "media": "AST_DB7Zagato_03",
+  "why": "id used by FH1 aus_showcaseminicoopers_65"
+ },
+ "1567": {
+  "id": 51567,
+  "media": "FOR_MustangBoss302_13",
+  "why": "id used by FH1 fia_showcase500abarthss_10"
+ },
+ "1569": {
+  "id": 51569,
+  "media": "HYU_GenesisCoupe_13",
+  "why": "id used by FH1 DLC for_mustangboss302_13"
+ },
+ "1574": {
+  "id": 51574,
+  "media": "AH_Sprite_58",
+  "why": "id used by FH1 DLC for_lcesvtraptor_12"
+ },
+ "1586": {
+  "id": 1586,
+  "media": "LIN_Continental_62",
+  "why": "FM4 id"
+ },
+ "1589": {
+  "id": 1589,
+  "media": "MG_MGB_65",
+  "why": "FM4 id"
+ },
+ "1591": {
+  "id": 1591,
+  "media": "PEU_205T16_84",
+  "why": "FM4 id"
+ },
+ "1606": {
+  "id": 51606,
+  "media": "VIP_91_Viper_13",
+  "why": "id used by FH1 DLC for_shelbygt500lce_13"
+ },
+ "1620": {
+  "id": 1620,
+  "media": "DOD_Challenger392_12",
+  "why": "FM4 id"
+ },
+ "1637": {
+  "id": 51637,
+  "media": "VIP_93_Viper_13",
+  "why": "id used by FH1 DLC cad_escalade_12"
+ }
+}
